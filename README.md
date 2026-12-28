@@ -1,6 +1,6 @@
 # Gourdanium (Minecraft 26.1.2 / NeoForge)
 
-![Minecraft 26.1.2](https://shields.io) ![NeoForge 26.1.2.130](https://shields.io) ![License MIT](https://shields.io) [![CurseForge](https://shields.io)](https://curseforge.com) [![Release](https://shields.ioWizardon777/gourdanium?style=flat&logo=github&label=Release)](https://github.comWizardon777/gourdanium/releases)
+![Minecraft 26.1.2](https://img.shields.io/badge/Minecraft-26.1.2-brightgreen?style=flat&logo=minecraft) ![NeoForge 26.1.2.130](https://img.shields.io/badge/NeoForge-26.1.2.130-orange?style=flat) ![License MIT](https://img.shields.io/badge/License-MIT-blue?style=flat) [![CurseForge](https://img.shields.io/curseforge/dt/1859569?style=flat&logo=curseforge&label=CurseForge)](https://www.https://curseforge.com) [![Release](https://img.shields.io/github/v/release/Wizardon777/gourdanium?style=flat&logo=github&label=Release)](https://github.comWizardon777/gourdanium/releases)
 
 **Gourdanium** is a tech-infused mineral agriculture, elemental combat, and endgame boss mod built around pumpkins. Cultivate 19+ vanilla, elemental, and modded ore crops, automate harvesting with RF-powered pumpkin machines, forge prismatic Chaos gear, and conquer **The Gourdian** in rare Overworld Sanctums.
 
