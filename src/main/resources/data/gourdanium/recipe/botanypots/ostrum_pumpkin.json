@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ad_astra"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:ostrum_pumpkin_seeds"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthTicks": 3600,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:ostrum_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "ad_astra:mars_ostrum_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "ad_astra:mars_ostrum_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:ostrum_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

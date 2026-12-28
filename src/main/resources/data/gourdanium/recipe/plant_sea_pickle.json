@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "WLW",
+    "   "
+  ],
+  "key": {
+    "G": "gourdanium:light_element",
+    "W": "gourdanium:water_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:sea_pickle",
+    "count": 4
+  }
+}

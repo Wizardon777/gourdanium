@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CNC",
+    "NFN",
+    "CNC"
+  ],
+  "key": {
+    "C": "gourdanium:chaos_element",
+    "N": "minecraft:netherite_ingot",
+    "F": "minecraft:elytra"
+  },
+  "result": {
+    "id": "gourdanium:chaos_ring",
+    "count": 1
+  }
+}

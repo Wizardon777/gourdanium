@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "gourdanium:growth_accelerator_t2"
+    },
+    "title": {
+      "translate": "advancements.gourdanium.growth_accelerator_t2.title"
+    },
+    "description": {
+      "translate": "advancements.gourdanium.growth_accelerator_t2.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_t2": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:growth_accelerator_t2"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "gourdanium:growth_accelerator_t1"
+}

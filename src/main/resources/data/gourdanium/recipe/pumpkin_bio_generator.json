@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IJI",
+    "RFR",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "J": "minecraft:jack_o_lantern",
+    "R": "minecraft:redstone",
+    "F": "minecraft:furnace"
+  },
+  "result": {
+    "id": "gourdanium:pumpkin_bio_generator",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    " L ",
+    "   "
+  ],
+  "key": {
+    "F": "gourdanium:fire_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:red_tulip",
+    "count": 4
+  }
+}

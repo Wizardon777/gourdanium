@@ -1,0 +1,18 @@
+{
+  "name": "DNA Smasher",
+  "icon": "gourdanium:pumpkin_dna_smasher",
+  "category": "gourdanium:machines",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:pumpkin_dna_smasher",
+      "text": "The $(#1A5FB4)Pumpkin DNA Smasher$() infuses $(#1A5FB4)Pumpkin Seeds$() with an $(#1A5FB4)Ore Block$() using $(#5E2A84)FE$(), $(#5E2A84)Water$(), and $(#5E2A84)Experience$().$(br2)Hover over the $(#5E2A84)Smash!$() button to inspect exact XP and Water requirements, and check the live status readout above the progress arrow."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Water, XP & Automation",
+      "text": "$(li)$(#5E2A84)Water Tank$(): Holds $(#5E2A84)16,000 mB$(). Right-click with a Water Bucket or pipe water into any side.$(li)$(#5E2A84)XP Buffer & Liquid XP$(): Absorbs XP directly from your player bar when clicking $(#5E2A84)Smash!$(), or accepts piped $(#5E2A84)#c:experience$() fluids ($(#5E2A84)20 mB = 1 XP$()).$(li)$(#5E2A84)Auto-Crafting$(): Supplying a $(#5E2A84)Redstone Signal$() automatically triggers crafts whenever ingredients, FE, Water, and XP are ready."
+    }
+  ]
+}

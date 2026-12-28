@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "botanypots" },
+    { "type": "neoforge:mod_loaded", "modid": "thermal" }
+  ],
+  "type": "botanypots:crop",
+  "seed": { "item": "gourdanium:apatite_pumpkin_seeds" },
+  "categories": ["dirt", "farmland"],
+  "growthTicks": 1400,
+  "display": [
+    { "type": "botanypots:aging", "block": "gourdanium:apatite_pumpkin_stem" },
+    { "type": "botanypots:simple", "block": "thermal:apatite_ore" }
+  ],
+  "drops": [
+    { "chance": 1.0, "output": { "id": "thermal:apatite_ore", "count": 1 } },
+    { "chance": 0.15, "output": { "id": "gourdanium:apatite_pumpkin_seeds", "count": 1 } }
+  ]
+}

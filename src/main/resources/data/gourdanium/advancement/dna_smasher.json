@@ -1,0 +1,25 @@
+{
+  "parent": "gourdanium:primal_elements",
+  "display": {
+    "icon": {
+      "id": "gourdanium:pumpkin_dna_smasher"
+    },
+    "title": "Botanical Alchemy",
+    "description": "Craft a Pumpkin DNA Smasher",
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:pumpkin_dna_smasher"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

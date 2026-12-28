@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "botanypots" },
+    { "type": "neoforge:mod_loaded", "modid": "allthemodium" }
+  ],
+  "type": "botanypots:crop",
+  "seed": { "item": "gourdanium:vibranium_pumpkin_seeds" },
+  "categories": ["growth_catalyst"],
+  "growthTicks": 8000,
+  "display": [
+    { "type": "botanypots:aging", "block": "gourdanium:vibranium_pumpkin_stem" },
+    { "type": "botanypots:simple", "block": "allthemodium:nether_vibranium_ore" }
+  ],
+  "drops": [
+    { "chance": 1.0, "output": { "id": "allthemodium:nether_vibranium_ore", "count": 1 } },
+    { "chance": 0.15, "output": { "id": "gourdanium:vibranium_pumpkin_seeds", "count": 1 } }
+  ]
+}

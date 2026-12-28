@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AWA",
+    "W W",
+    "AWA"
+  ],
+  "key": {
+    "A": "gourdanium:air_element",
+    "W": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "minecraft:snow_block",
+    "count": 8
+  }
+}

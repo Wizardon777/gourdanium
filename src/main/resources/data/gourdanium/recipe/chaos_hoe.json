@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "EWF",
+    "ACL",
+    "DKM"
+  ],
+  "key": {
+    "E": "gourdanium:earth_hoe",
+    "W": "gourdanium:water_hoe",
+    "F": "gourdanium:fire_hoe",
+    "A": "gourdanium:air_hoe",
+    "C": "gourdanium:chaos_element",
+    "L": "gourdanium:light_hoe",
+    "D": "gourdanium:dark_hoe",
+    "K": "gourdanium:life_hoe",
+    "M": "gourdanium:death_hoe"
+  },
+  "result": {
+    "id": "gourdanium:chaos_hoe",
+    "count": 1
+  }
+}

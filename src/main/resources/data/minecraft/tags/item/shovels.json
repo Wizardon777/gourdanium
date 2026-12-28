@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:earth_shovel",
+    "gourdanium:water_shovel",
+    "gourdanium:fire_shovel",
+    "gourdanium:air_shovel",
+    "gourdanium:light_shovel",
+    "gourdanium:dark_shovel",
+    "gourdanium:life_shovel",
+    "gourdanium:death_shovel",
+    "gourdanium:chaos_shovel"
+  ]
+}

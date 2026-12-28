@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "alltheores"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:zinc_pumpkin_seeds"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthTicks": 1600,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:zinc_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "alltheores:zinc_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "alltheores:zinc_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:zinc_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

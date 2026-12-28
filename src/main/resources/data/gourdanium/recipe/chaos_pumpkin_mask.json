@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EWF",
+    "ACL",
+    "DXY"
+  ],
+  "key": {
+    "E": "gourdanium:earth_pumpkin_mask",
+    "W": "gourdanium:water_pumpkin_mask",
+    "F": "gourdanium:fire_pumpkin_mask",
+    "A": "gourdanium:air_pumpkin_mask",
+    "C": "gourdanium:chaos_element",
+    "L": "gourdanium:light_pumpkin_mask",
+    "D": "gourdanium:dark_pumpkin_mask",
+    "X": "gourdanium:life_pumpkin_mask",
+    "Y": "gourdanium:death_pumpkin_mask"
+  },
+  "result": {
+    "id": "gourdanium:chaos_pumpkin_mask",
+    "count": 1
+  }
+}

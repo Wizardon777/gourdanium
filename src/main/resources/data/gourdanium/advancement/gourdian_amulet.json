@@ -1,0 +1,34 @@
+{
+  "parent": "gourdanium:gourdian_heart",
+  "display": {
+    "icon": {
+      "id": "gourdanium:gourdian_amulet"
+    },
+    "title": {
+      "translate": "advancements.gourdanium.gourdian_amulet.title"
+    },
+    "description": {
+      "translate": "advancements.gourdanium.gourdian_amulet.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_amulet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:gourdian_amulet"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 350
+  }
+}

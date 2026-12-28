@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:earth_pumpkin_mask",
+    "gourdanium:water_pumpkin_mask",
+    "gourdanium:fire_pumpkin_mask",
+    "gourdanium:air_pumpkin_mask",
+    "gourdanium:light_pumpkin_mask",
+    "gourdanium:dark_pumpkin_mask",
+    "gourdanium:life_pumpkin_mask",
+    "gourdanium:death_pumpkin_mask"
+  ]
+}

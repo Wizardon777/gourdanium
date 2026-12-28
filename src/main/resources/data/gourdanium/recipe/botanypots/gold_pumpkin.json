@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:gold_pumpkin_seeds"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthTicks": 2000,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:gold_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "minecraft:gold_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "minecraft:gold_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:gold_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "E",
+    "E",
+    "S"
+  ],
+  "key": {
+    "E": "gourdanium:light_element",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "gourdanium:light_sword",
+    "count": 1
+  }
+}

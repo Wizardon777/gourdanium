@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "id": "gourdanium:chaos_pumpkin_chestplate"
+    },
+    "title": {
+      "translate": "advancements.gourdanium.chaos_armor.title"
+    },
+    "description": {
+      "translate": "advancements.gourdanium.chaos_armor.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "mask": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:chaos_pumpkin_mask"
+            ]
+          }
+        ]
+      }
+    },
+    "chest": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:chaos_pumpkin_chestplate"
+            ]
+          }
+        ]
+      }
+    },
+    "legs": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:chaos_pumpkin_leggings"
+            ]
+          }
+        ]
+      }
+    },
+    "boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:chaos_pumpkin_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "gourdanium:chaos_mask",
+  "rewards": {
+    "experience": 250
+  }
+}

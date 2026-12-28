@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "GWG",
+    "GGG"
+  ],
+  "key": {
+    "G": "gourdanium:light_element",
+    "W": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "minecraft:sea_lantern",
+    "count": 4
+  }
+}

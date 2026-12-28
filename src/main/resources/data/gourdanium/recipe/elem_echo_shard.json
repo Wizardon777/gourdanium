@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "KDK",
+    "D D",
+    "KDK"
+  ],
+  "key": {
+    "K": "gourdanium:dark_element",
+    "D": "gourdanium:death_element"
+  },
+  "result": {
+    "id": "minecraft:echo_shard",
+    "count": 4
+  }
+}

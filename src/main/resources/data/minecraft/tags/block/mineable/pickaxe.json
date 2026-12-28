@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:pumpkin_dna_smasher",
+    "gourdanium:earth_ore",
+    "gourdanium:water_ore",
+    "gourdanium:fire_ore",
+    "gourdanium:air_ore",
+    "gourdanium:light_ore",
+    "gourdanium:life_ore",
+    "gourdanium:death_ore",
+    "gourdanium:dark_ore",
+    "gourdanium:pumpkin_bio_generator",
+    "gourdanium:chaos_ore",
+    "gourdanium:growth_catalyst",
+    "gourdanium:growth_accelerator_t1",
+    "gourdanium:growth_accelerator_t2",
+    "gourdanium:growth_accelerator_t3",
+    "gourdanium:pumpkin_harvester"
+  ]
+}

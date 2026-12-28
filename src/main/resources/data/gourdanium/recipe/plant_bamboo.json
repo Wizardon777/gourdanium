@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    " A ",
+    " L "
+  ],
+  "key": {
+    "L": "gourdanium:life_element",
+    "A": "gourdanium:air_element"
+  },
+  "result": {
+    "id": "minecraft:bamboo",
+    "count": 8
+  }
+}

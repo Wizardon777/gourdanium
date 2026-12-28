@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " K ",
+    "KGK",
+    " K "
+  ],
+  "key": {
+    "K": "gourdanium:dark_element",
+    "G": "gourdanium:light_element"
+  },
+  "result": {
+    "id": "minecraft:tinted_glass",
+    "count": 8
+  }
+}

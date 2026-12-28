@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WGW",
+    "GNG",
+    "WGW"
+  ],
+  "key": {
+    "W": "gourdanium:water_element",
+    "G": "gourdanium:light_element",
+    "N": "minecraft:nautilus_shell"
+  },
+  "result": {
+    "id": "minecraft:heart_of_the_sea",
+    "count": 1
+  }
+}

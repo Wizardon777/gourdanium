@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "LLL",
+    "   "
+  ],
+  "key": {
+    "E": "gourdanium:earth_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:hanging_roots",
+    "count": 8
+  }
+}

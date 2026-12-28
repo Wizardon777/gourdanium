@@ -1,0 +1,28 @@
+{
+  "parent": "gourdanium:root",
+  "display": {
+    "icon": {
+      "id": "gourdanium:fire_element"
+    },
+    "title": "Primal Harvest",
+    "description": "Obtain your first Tier 1 Element (Earth, Water, Fire, or Air)",
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:earth_element",
+              "gourdanium:water_element",
+              "gourdanium:fire_element",
+              "gourdanium:air_element"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "gourdanium:chaos_element"
+    },
+    "title": "Gourdanium",
+    "description": "Harness the primal elements and grow your riches from pumpkins",
+    "background": "minecraft:block/carved_pumpkin",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:pumpkin",
+              "minecraft:pumpkin_seeds",
+              "gourdanium:earth_element",
+              "gourdanium:water_element",
+              "gourdanium:fire_element",
+              "gourdanium:air_element",
+              "gourdanium:light_element",
+              "gourdanium:dark_element",
+              "gourdanium:life_element",
+              "gourdanium:death_element",
+              "gourdanium:chaos_element"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

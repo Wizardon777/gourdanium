@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WLW",
+    "LWL",
+    "WLW"
+  ],
+  "key": {
+    "W": "gourdanium:water_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:turtle_scute",
+    "count": 2
+  }
+}

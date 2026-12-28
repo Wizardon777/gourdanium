@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:earth_hoe",
+    "gourdanium:water_hoe",
+    "gourdanium:fire_hoe",
+    "gourdanium:air_hoe",
+    "gourdanium:light_hoe",
+    "gourdanium:dark_hoe",
+    "gourdanium:life_hoe",
+    "gourdanium:death_hoe",
+    "gourdanium:chaos_hoe"
+  ]
+}

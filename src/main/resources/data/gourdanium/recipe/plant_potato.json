@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "ELE",
+    " E "
+  ],
+  "key": {
+    "E": "gourdanium:earth_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:potato",
+    "count": 8
+  }
+}

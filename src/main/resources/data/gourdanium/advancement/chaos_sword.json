@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "gourdanium:chaos_sword"
+    },
+    "title": {
+      "translate": "advancements.gourdanium.chaos_sword.title"
+    },
+    "description": {
+      "translate": "advancements.gourdanium.chaos_sword.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_csword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:chaos_sword"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "gourdanium:elemental_blade",
+  "rewards": {
+    "experience": 250
+  }
+}

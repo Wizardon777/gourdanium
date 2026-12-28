@@ -1,0 +1,23 @@
+{
+  "name": "Elemental Arrows",
+  "icon": "gourdanium:chaos_arrow",
+  "category": "gourdanium:gear",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Elemental Munitions",
+      "text": "Surround any $(#1A5FB4)Element$() with 8 Arrows to craft 8 $(#1A5FB4)Elemental Arrows$(), compatible with Bows, Crossbows, and Dispensers:$(br2)$(li)$(#5E2A84)Tier 1$(): Earth (Slow/Weak), Water (Fatigue), Fire (8s Ignite), Air (Gale Lift)$(li)$(#5E2A84)Tier 2$(): Light (+6 Smite), Dark (Blind/Speed), Life (Heals +2 Hearts), Death (Wither II)"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:fire_arrow",
+      "text": "Each primal or higher element infuses 8 vanilla arrows with its signature impact effect."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:chaos_arrow",
+      "text": "Surround 1 $(#1A5FB4)Chaos Element$() with 8 Arrows to craft $(#5E2A84)Chaos Arrows$(), unleashing all 8 elemental impacts and a magic burst on hit."
+    }
+  ]
+}

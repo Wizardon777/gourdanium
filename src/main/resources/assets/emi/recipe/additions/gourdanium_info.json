@@ -1,0 +1,67 @@
+{
+  "recipes": [
+    {
+      "type": "emi:info",
+      "stacks": ["item:gourdanium:pumpkin_bio_generator"],
+      "text": "Generates RF (Redstone Flux) by burning pumpkins, carved pumpkins, jack o'lanterns, pumpkin pie, and pumpkin seeds. Automatically pushes RF to adjacent machines and energy cables."
+    },
+    {
+      "type": "emi:info",
+      "stacks": ["item:gourdanium:pumpkin_dna_smasher"],
+      "text": "Splices Ore Blocks with Pumpkin Seeds using RF, Water, and Experience (player XP levels or piped liquid XP) to create renewable Ore Pumpkin Seeds."
+    },
+    {
+      "type": "emi:info",
+      "stacks": ["item:gourdanium:pumpkin_harvester"],
+      "text": "Scans a 7x7x1 zone directly in front of its face and mines grown ore blocks for 1600 RF each using an inserted Pickaxe (respecting minimum mining tier). Auto-pushes drops into inventories placed directly above it."
+    },
+    {
+      "type": "emi:info",
+      "stacks": ["item:gourdanium:growth_catalyst"],
+      "text": "Place directly beneath farmland or mature Ore Pumpkin Stems to boost crop growth speed. Also functions as a 1.5x speed soil inside Botany Pots."
+    },
+    {
+      "type": "emi:info",
+      "stacks": [
+        "item:gourdanium:growth_accelerator_t1",
+        "item:gourdanium:growth_accelerator_t2",
+        "item:gourdanium:growth_accelerator_t3"
+      ],
+      "text": "Stack vertically beneath farmland to pulse extra growth ticks upward into crops above them. Also works as a Botany Pots fertilizer (T1: 250, T2: 600, T3: 1,500 ticks)."
+    },
+    {
+      "type": "emi:info",
+      "stacks": [
+        "item:gourdanium:coal_pumpkin_seeds",
+        "item:gourdanium:copper_pumpkin_seeds",
+        "item:gourdanium:iron_pumpkin_seeds",
+        "item:gourdanium:gold_pumpkin_seeds",
+        "item:gourdanium:redstone_pumpkin_seeds",
+        "item:gourdanium:lapis_pumpkin_seeds",
+        "item:gourdanium:diamond_pumpkin_seeds",
+        "item:gourdanium:emerald_pumpkin_seeds",
+        "item:gourdanium:quartz_pumpkin_seeds",
+        "item:gourdanium:netherite_pumpkin_seeds",
+        "item:gourdanium:earth_pumpkin_seeds",
+        "item:gourdanium:water_pumpkin_seeds",
+        "item:gourdanium:fire_pumpkin_seeds",
+        "item:gourdanium:air_pumpkin_seeds",
+        "item:gourdanium:light_pumpkin_seeds",
+        "item:gourdanium:dark_pumpkin_seeds",
+        "item:gourdanium:life_pumpkin_seeds",
+        "item:gourdanium:death_pumpkin_seeds",
+        "item:gourdanium:chaos_pumpkin_seeds"
+      ],
+      "text": "Crafted in the Pumpkin DNA Smasher. Plant on farmland adjacent to empty dirt/grass to grow renewable ore blocks—or grow directly inside a Botany Pot!"
+    },
+    {
+      "type": "emi:info",
+      "stacks": [
+        "item:gourdanium:chaos_pumpkin_chestplate",
+        "item:gourdanium:chaos_pumpkin_leggings",
+        "item:gourdanium:chaos_pumpkin_boots"
+      ],
+      "text": "Endgame Netherite-tier armor forged from Chaos Shards. Fire-resistant with high armor, toughness, and knockback resistance."
+    }
+  ]
+}

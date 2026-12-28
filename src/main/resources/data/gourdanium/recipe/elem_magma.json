@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "FEF",
+    " F "
+  ],
+  "key": {
+    "F": "gourdanium:fire_element",
+    "E": "gourdanium:earth_element"
+  },
+  "result": {
+    "id": "minecraft:magma_block",
+    "count": 4
+  }
+}

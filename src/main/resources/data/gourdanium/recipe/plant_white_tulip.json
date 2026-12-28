@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    " L ",
+    "   "
+  ],
+  "key": {
+    "A": "gourdanium:air_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:white_tulip",
+    "count": 4
+  }
+}

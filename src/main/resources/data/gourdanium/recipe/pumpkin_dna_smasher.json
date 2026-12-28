@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IDI",
+    "WPW",
+    "IRI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:diamond",
+    "W": "minecraft:water_bucket",
+    "P": "minecraft:carved_pumpkin",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "gourdanium:pumpkin_dna_smasher",
+    "count": 1
+  }
+}

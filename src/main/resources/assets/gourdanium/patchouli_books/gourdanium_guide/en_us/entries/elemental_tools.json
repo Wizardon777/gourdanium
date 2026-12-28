@@ -1,0 +1,38 @@
+{
+  "name": "Elemental Tools",
+  "icon": "gourdanium:chaos_pickaxe",
+  "category": "gourdanium:gear",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Elemental Toolsets",
+      "text": "Craft $(#1A5FB4)Pickaxes, Axes, Shovels, and Hoes$() from each element. Mining levels match their ore tier:$(br2)$(li)$(#5E2A84)Iron Tier (350 Dur)$(): Earth (Haste I), Water (Conduit Power), Fire (Auto-Smelt), Air (Magnetic Drops)$(li)$(#5E2A84)Diamond Tier (1561 Dur)$(): Light (Night Vision), Dark (Sneak Speed), Life (Auto-Replant Hoe), Death (Sneak 3x3 Mining)"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:chaos_pickaxe",
+      "text": "Surround 1 $(#1A5FB4)Chaos Element$() with all 8 $(#1A5FB4)Elemental Pickaxes$() to forge the $(#5E2A84)Unbreakable Chaos Pickaxe$() (Netherite tier + all perks + 3x3 sneak mining)."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:chaos_axe",
+      "text": "Surround 1 $(#1A5FB4)Chaos Element$() with all 8 $(#1A5FB4)Elemental Axes$() to forge the $(#5E2A84)Unbreakable Chaos Axe$() with auto-smelt, magnetic drops, and 3x3 felling."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:chaos_shovel",
+      "text": "Surround 1 $(#1A5FB4)Chaos Element$() with all 8 $(#1A5FB4)Elemental Shovels$() to forge the $(#5E2A84)Unbreakable Chaos Shovel$() with 3x3 excavation."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:chaos_hoe",
+      "text": "Surround 1 $(#1A5FB4)Chaos Element$() with all 8 $(#1A5FB4)Elemental Hoes$() to forge the $(#5E2A84)Unbreakable Chaos Hoe$() with auto-replanting and 3x3 tilling."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chaos Tool Controller",
+      "text": "While holding any $(#5E2A84)Chaos Tool$() (Pickaxe, Axe, Shovel, or Hoe), press $(#E5A50A)Shift + G$() to open the $(#5E2A84)Chaos Tool Effects GUI$() and toggle Haste II, Fire Resistance, Night Vision, Speed, 3x3 Area Mining, Auto-Smelt, Magnetic Drops, XP Bottles, or Auto-Replant ON or OFF."
+    }
+  ]
+}

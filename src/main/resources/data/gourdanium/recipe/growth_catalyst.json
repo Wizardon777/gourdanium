@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EWF",
+    "ANL",
+    "DXY"
+  ],
+  "key": {
+    "E": "gourdanium:earth_element",
+    "W": "gourdanium:water_element",
+    "F": "gourdanium:fire_element",
+    "A": "gourdanium:air_element",
+    "N": "minecraft:nether_star",
+    "L": "gourdanium:light_element",
+    "D": "gourdanium:dark_element",
+    "X": "gourdanium:life_element",
+    "Y": "gourdanium:death_element"
+  },
+  "result": {
+    "id": "gourdanium:growth_catalyst",
+    "count": 1
+  }
+}

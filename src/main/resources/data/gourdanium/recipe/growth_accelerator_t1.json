@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IWI",
+    "ERF",
+    "IAI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone_block",
+    "E": "gourdanium:earth_element",
+    "W": "gourdanium:water_element",
+    "F": "gourdanium:fire_element",
+    "A": "gourdanium:air_element"
+  },
+  "result": {
+    "id": "gourdanium:growth_accelerator_t1",
+    "count": 1
+  }
+}

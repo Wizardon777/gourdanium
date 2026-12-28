@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FDF",
+    "DWD",
+    "FDF"
+  ],
+  "key": {
+    "F": "gourdanium:fire_element",
+    "D": "gourdanium:death_element",
+    "W": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "minecraft:ghast_tear",
+    "count": 1
+  }
+}

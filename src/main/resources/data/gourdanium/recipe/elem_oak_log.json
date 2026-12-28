@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ELW"
+  ],
+  "key": {
+    "E": "gourdanium:earth_element",
+    "L": "gourdanium:life_element",
+    "W": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "minecraft:oak_log",
+    "count": 8
+  }
+}

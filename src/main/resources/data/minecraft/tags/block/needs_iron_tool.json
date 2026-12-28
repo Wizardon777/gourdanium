@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:earth_ore",
+    "gourdanium:water_ore",
+    "gourdanium:fire_ore",
+    "gourdanium:air_ore"
+  ]
+}

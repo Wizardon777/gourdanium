@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "KLE",
+    "   "
+  ],
+  "key": {
+    "E": "gourdanium:earth_element",
+    "K": "gourdanium:dark_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:cocoa_beans",
+    "count": 8
+  }
+}

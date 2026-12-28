@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveores"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:vulpus_pumpkin_seeds"
+  },
+  "categories": [
+    "growth_catalyst"
+  ],
+  "growthTicks": 5000,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:vulpus_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "immersiveores:vulpus_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "immersiveores:vulpus_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:vulpus_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "parent": "gourdanium:chaos_mask",
+  "display": {
+    "icon": {
+      "id": "gourdanium:gourdian_heart"
+    },
+    "title": {
+      "translate": "advancements.gourdanium.slay_gourdian.title"
+    },
+    "description": {
+      "translate": "advancements.gourdanium.slay_gourdian.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "kill_gourdian": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "gourdanium:gourdian"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 500
+  }
+}

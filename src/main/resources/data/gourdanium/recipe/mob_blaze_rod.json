@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FGF",
+    "FDF",
+    "FGF"
+  ],
+  "key": {
+    "F": "gourdanium:fire_element",
+    "G": "gourdanium:light_element",
+    "D": "gourdanium:death_element"
+  },
+  "result": {
+    "id": "minecraft:blaze_rod",
+    "count": 2
+  }
+}

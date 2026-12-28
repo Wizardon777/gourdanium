@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LEW"
+  ],
+  "key": {
+    "L": "gourdanium:life_element",
+    "E": "gourdanium:earth_element",
+    "W": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "minecraft:spruce_log",
+    "count": 8
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    }
+  ],
+  "type": "botanypots:soil",
+  "input": {
+    "item": "gourdanium:growth_catalyst"
+  },
+  "display": {
+    "type": "botanypots:simple",
+    "block": "gourdanium:growth_catalyst"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthModifier": 1.5
+}

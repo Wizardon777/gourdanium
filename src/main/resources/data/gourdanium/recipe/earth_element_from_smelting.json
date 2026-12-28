@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "earth_element",
+  "ingredient": "gourdanium:earth_ore",
+  "result": {
+    "id": "gourdanium:earth_element",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

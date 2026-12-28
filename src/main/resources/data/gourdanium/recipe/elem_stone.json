@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EEE",
+    "EFE",
+    "EEE"
+  ],
+  "key": {
+    "E": "gourdanium:earth_element",
+    "F": "gourdanium:fire_element"
+  },
+  "result": {
+    "id": "minecraft:stone",
+    "count": 16
+  }
+}

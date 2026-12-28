@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LWE"
+  ],
+  "key": {
+    "L": "gourdanium:life_element",
+    "W": "gourdanium:water_element",
+    "E": "gourdanium:earth_element"
+  },
+  "result": {
+    "id": "minecraft:acacia_log",
+    "count": 8
+  }
+}

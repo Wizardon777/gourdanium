@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AAA",
+    "AEA",
+    "AAA"
+  ],
+  "key": {
+    "A": "minecraft:arrow",
+    "E": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "gourdanium:water_arrow",
+    "count": 8
+  }
+}

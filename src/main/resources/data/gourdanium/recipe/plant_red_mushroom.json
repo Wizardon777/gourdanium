@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "KL ",
+    "   "
+  ],
+  "key": {
+    "F": "gourdanium:fire_element",
+    "K": "gourdanium:dark_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:red_mushroom",
+    "count": 4
+  }
+}

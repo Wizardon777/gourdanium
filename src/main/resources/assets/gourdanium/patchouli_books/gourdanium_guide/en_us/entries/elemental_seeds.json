@@ -1,0 +1,18 @@
+{
+  "name": "Elemental Ore Seeds",
+  "icon": "gourdanium:chaos_pumpkin_seeds",
+  "category": "gourdanium:crops",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Tiered Seed Fusion",
+      "text": "Elemental seeds evolve across three tiers in the $(l:gourdanium:machines/dna_smasher)DNA Smasher$():$(br2)$(li)$(#5E2A84)Tier 1 (Pumpkin Seeds)$(): Earth, Water, Fire, Air (3\u20134 Lvls)$(li)$(#5E2A84)Tier 2 (Any T1 Seed)$(): Light, Dark, Life, Death (5\u20136 Lvls)$(li)$(#5E2A84)Tier 3 (Any T2 Seed)$(): Chaos + 1 Nether Star (25 Lvls)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "gourdanium:chaos_pumpkin_seeds",
+      "text": "Grow $(#1A5FB4)Chaos Pumpkin Seeds$() over a $(#1A5FB4)Growth Catalyst$() to harvest $(#1A5FB4)Chaos Ore$(), then smelt or crush it into $(#1A5FB4)Chaos Elements$()."
+    }
+  ]
+}

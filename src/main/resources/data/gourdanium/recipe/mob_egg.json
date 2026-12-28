@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    "LAL",
+    "   "
+  ],
+  "key": {
+    "L": "gourdanium:life_element",
+    "A": "gourdanium:air_element"
+  },
+  "result": {
+    "id": "minecraft:egg",
+    "count": 8
+  }
+}

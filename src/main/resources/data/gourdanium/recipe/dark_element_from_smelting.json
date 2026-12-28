@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "dark_element",
+  "ingredient": "gourdanium:dark_ore",
+  "result": {
+    "id": "gourdanium:dark_element",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

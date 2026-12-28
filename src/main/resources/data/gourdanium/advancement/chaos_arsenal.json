@@ -1,0 +1,30 @@
+{
+  "parent": "gourdanium:chaos_sword",
+  "display": {
+    "icon": {
+      "id": "gourdanium:chaos_sword"
+    },
+    "title": "Unbreakable Arsenal",
+    "description": "Forge the Chaos Sword, Chaos Arrow, or a Chaos Tool",
+    "frame": "challenge"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:chaos_sword",
+              "gourdanium:chaos_arrow",
+              "gourdanium:chaos_pickaxe",
+              "gourdanium:chaos_axe",
+              "gourdanium:chaos_shovel",
+              "gourdanium:chaos_hoe"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

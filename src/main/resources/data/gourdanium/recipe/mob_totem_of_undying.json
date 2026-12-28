@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LGL",
+    "GBG",
+    "LGL"
+  ],
+  "key": {
+    "L": "gourdanium:life_element",
+    "G": "gourdanium:light_element",
+    "B": "minecraft:gold_block"
+  },
+  "result": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1
+  }
+}

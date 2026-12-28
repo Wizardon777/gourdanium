@@ -1,0 +1,23 @@
+{
+  "name": "Elemental Swords",
+  "icon": "gourdanium:chaos_sword",
+  "category": "gourdanium:gear",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Elemental Blades",
+      "text": "Forge eight $(#1A5FB4)Elemental Swords$() from two matching elements and a stick:$(br2)$(li)$(#5E2A84)Iron Tier (350 Dur, 8 Dmg)$(): Earth (Slow/Weak), Water (Fatigue), Fire (Ignite), Air (Knockback)$(li)$(#5E2A84)Diamond Tier (1650 Dur, 10 Dmg)$(): Light (Smite/Glow), Dark (Blind/Speed), Life (Lifesteal), Death (Wither)"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:chaos_sword",
+      "text": "Surround 1 $(#1A5FB4)Chaos Element$() with all 8 $(#1A5FB4)Elemental Swords$() to forge the $(#5E2A84)Unbreakable Chaos Sword$() (36 Damage + all 8 elemental effects)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chaos Sword Controller",
+      "text": "While holding the $(#5E2A84)Chaos Sword$(), press $(#E5A50A)Shift + G$() (rebindable in $(#1A5FB4)Controls -> Key Binds$()) to open the $(#5E2A84)Chaos Sword Effects GUI$() and toggle any of its 8 elemental on-hit strike effects ON or OFF."
+    }
+  ]
+}

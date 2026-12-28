@@ -1,0 +1,6 @@
+{
+  "parent": "gourdanium:block/machine_3d_cube_all",
+  "textures": {
+    "all": "gourdanium:block/growth_catalyst"
+  }
+}

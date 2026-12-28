@@ -1,0 +1,37 @@
+{
+  "recipes": [
+    {
+      "type": "emi:info",
+      "stacks": [
+        "item:gourdanium:earth_ore",
+        "item:gourdanium:water_ore",
+        "item:gourdanium:fire_ore",
+        "item:gourdanium:air_ore",
+        "item:gourdanium:light_ore",
+        "item:gourdanium:dark_ore",
+        "item:gourdanium:life_ore",
+        "item:gourdanium:death_ore",
+        "item:gourdanium:chaos_ore"
+      ],
+      "text": "Elemental Ore Block: Generates underground and drops Elemental Shards when mined. Splice with Pumpkin Seeds inside the Pumpkin DNA Smasher to grow renewable ore blocks!"
+    },
+    { "type": "emi:info", "stacks": ["item:gourdanium:earth_element"], "text": "jei.gourdanium.earth_element.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:water_element"], "text": "jei.gourdanium.water_element.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:fire_element"], "text": "jei.gourdanium.fire_element.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:air_element"], "text": "jei.gourdanium.air_element.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:light_element"], "text": "jei.gourdanium.light_element.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:dark_element"], "text": "jei.gourdanium.dark_element.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:life_element"], "text": "jei.gourdanium.life_element.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:death_element"], "text": "jei.gourdanium.death_element.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:chaos_element"], "text": "jei.gourdanium.chaos_element.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:earth_pumpkin_mask"], "text": "jei.gourdanium.earth_pumpkin_mask.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:water_pumpkin_mask"], "text": "jei.gourdanium.water_pumpkin_mask.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:fire_pumpkin_mask"], "text": "jei.gourdanium.fire_pumpkin_mask.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:air_pumpkin_mask"], "text": "jei.gourdanium.air_pumpkin_mask.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:light_pumpkin_mask"], "text": "jei.gourdanium.light_pumpkin_mask.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:dark_pumpkin_mask"], "text": "jei.gourdanium.dark_pumpkin_mask.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:life_pumpkin_mask"], "text": "jei.gourdanium.life_pumpkin_mask.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:death_pumpkin_mask"], "text": "jei.gourdanium.death_pumpkin_mask.desc" },
+    { "type": "emi:info", "stacks": ["item:gourdanium:chaos_pumpkin_mask"], "text": "jei.gourdanium.chaos_pumpkin_mask.desc" }
+  ]
+}

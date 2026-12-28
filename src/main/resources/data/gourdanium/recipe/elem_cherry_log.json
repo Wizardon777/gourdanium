@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "E",
+    "L",
+    "W"
+  ],
+  "key": {
+    "E": "gourdanium:earth_element",
+    "L": "gourdanium:life_element",
+    "W": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "minecraft:cherry_log",
+    "count": 8
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "gourdanium:chaos_pumpkin_mask"
+    },
+    "title": {
+      "translate": "advancements.gourdanium.chaos_mask.title"
+    },
+    "description": {
+      "translate": "advancements.gourdanium.chaos_mask.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_cmask": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:chaos_pumpkin_mask"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "gourdanium:elemental_mask"
+}

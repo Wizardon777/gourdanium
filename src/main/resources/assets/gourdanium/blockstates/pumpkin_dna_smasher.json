@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "gourdanium:block/pumpkin_dna_smasher"
+    },
+    "lit=true": {
+      "model": "gourdanium:block/pumpkin_dna_smasher_on"
+    }
+  }
+}

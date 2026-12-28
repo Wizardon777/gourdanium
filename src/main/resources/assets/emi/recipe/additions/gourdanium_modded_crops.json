@@ -1,0 +1,49 @@
+{
+  "recipes": [
+    {
+      "type": "emi:info",
+      "stacks": [
+        "item:gourdanium:osmium_pumpkin_seeds",
+        "item:gourdanium:tin_pumpkin_seeds",
+        "item:gourdanium:lead_pumpkin_seeds",
+        "item:gourdanium:uranium_pumpkin_seeds",
+        "item:gourdanium:fluorite_pumpkin_seeds",
+        "item:gourdanium:nickel_pumpkin_seeds",
+        "item:gourdanium:platinum_pumpkin_seeds",
+        "item:gourdanium:zinc_pumpkin_seeds",
+        "item:gourdanium:silver_pumpkin_seeds",
+        "item:gourdanium:aluminum_pumpkin_seeds",
+        "item:gourdanium:sulfur_pumpkin_seeds",
+        "item:gourdanium:niter_pumpkin_seeds",
+        "item:gourdanium:cinnabar_pumpkin_seeds",
+        "item:gourdanium:apatite_pumpkin_seeds",
+        "item:gourdanium:ruby_pumpkin_seeds",
+        "item:gourdanium:sapphire_pumpkin_seeds",
+        "item:gourdanium:certus_quartz_pumpkin_seeds",
+        "item:gourdanium:bauxite_pumpkin_seeds",
+        "item:gourdanium:antimony_pumpkin_seeds",
+        "item:gourdanium:monazite_pumpkin_seeds",
+        "item:gourdanium:tungsten_pumpkin_seeds",
+        "item:gourdanium:titanium_pumpkin_seeds",
+        "item:gourdanium:iridium_pumpkin_seeds",
+        "item:gourdanium:uraninite_pumpkin_seeds",
+        "item:gourdanium:iesnium_pumpkin_seeds",
+        "item:gourdanium:draconium_pumpkin_seeds",
+        "item:gourdanium:allthemodium_pumpkin_seeds",
+        "item:gourdanium:vibranium_pumpkin_seeds",
+        "item:gourdanium:unobtainium_pumpkin_seeds",
+        "item:gourdanium:peridot_pumpkin_seeds",
+        "item:gourdanium:salt_pumpkin_seeds",
+        "item:gourdanium:enderium_pumpkin_seeds",
+        "item:gourdanium:vulpus_pumpkin_seeds",
+        "item:gourdanium:immersive_vibranium_pumpkin_seeds",
+        "item:gourdanium:desh_pumpkin_seeds",
+        "item:gourdanium:ostrum_pumpkin_seeds",
+        "item:gourdanium:calorite_pumpkin_seeds",
+        "item:gourdanium:etrium_pumpkin_seeds",
+        "item:gourdanium:novite_pumpkin_seeds"
+      ],
+      "text": "Modded Ore Pumpkin Seeds: Crafted in the Pumpkin DNA Smasher when the corresponding mod is installed. Plant on farmland adjacent to empty dirt/grass\u2014or inside a Botany Pot\u2014to grow renewable modded ore blocks!"
+    }
+  ]
+}

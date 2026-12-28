@@ -1,0 +1,18 @@
+{
+  "name": "Pumpkin Bio-Generator",
+  "icon": "gourdanium:pumpkin_bio_generator",
+  "category": "gourdanium:machines",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:pumpkin_bio_generator",
+      "text": "The $(#1A5FB4)Pumpkin Bio-Generator$() burns pumpkins, pumpkin foods, seeds, and elemental essences to generate $(#5E2A84)FE (Forge Energy)$().$(br2)It stores up to $(#5E2A84)200,000 FE$() and automatically pushes power out of all six sides to adjacent machines and energy cables."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fuel Values & Controls",
+      "text": "$(li)$(#5E2A84)Seeds$(): 1,500 FE (50 FE/t)$(li)$(#5E2A84)Pumpkins$(): 6,000 FE (60 FE/t)$(li)$(#5E2A84)Pumpkin Pie$(): 8,000 FE (80 FE/t)$(li)$(#5E2A84)Jack o'Lantern$(): 12,000 FE (80 FE/t)$(li)$(#5E2A84)Tier 1 Elements$(): 16,000 FE (100 FE/t; Fire: 32,000 FE)$(li)$(#5E2A84)Tier 2 Elements$(): 40,000 FE (250 FE/t)$(li)$(#5E2A84)Chaos Element$(): 160,000 FE (500 FE/t)$(br2)Use the $(#5E2A84)Speaker Toggle$() in the top-right header to mute crackling audio."
+    }
+  ]
+}

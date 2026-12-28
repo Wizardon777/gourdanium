@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "L  ",
+    "L  ",
+    "L  "
+  ],
+  "key": {
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:vine",
+    "count": 8
+  }
+}

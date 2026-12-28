@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    "LEL",
+    " L "
+  ],
+  "key": {
+    "E": "gourdanium:earth_element",
+    "L": "gourdanium:light_element"
+  },
+  "result": {
+    "id": "minecraft:amethyst_shard",
+    "count": 8
+  }
+}

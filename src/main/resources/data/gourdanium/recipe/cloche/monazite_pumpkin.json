@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded","modid":"immersiveengineering"},{"type":"neoforge:mod_loaded","modid":"modern_industrialization"}],
+  "type": "immersiveengineering:cloche",
+  "input": "gourdanium:monazite_pumpkin_seeds",
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "gourdanium:monazite_pumpkin_stem"
+  },
+  "results": [
+    {
+      "id": "modern_industrialization:monazite_ore",
+      "count": 1
+    }
+  ],
+  "soil": ["minecraft:dirt","minecraft:farmland","gourdanium:growth_catalyst"],
+  "time": 800
+}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","pattern":["IPI","ERE","IHI"],"key":{"I":"minecraft:iron_ingot","P":"minecraft:iron_pickaxe","E":"gourdanium:earth_element","R":"minecraft:redstone_block","H":"minecraft:hopper"},"result":{"id":"gourdanium:pumpkin_harvester","count":1}}

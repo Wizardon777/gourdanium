@@ -1,0 +1,33 @@
+{
+  "parent": "gourdanium:primal_elements",
+  "display": {
+    "icon": {
+      "id": "gourdanium:air_arrow"
+    },
+    "title": "Elemental Quiver",
+    "description": "Craft Elemental Arrows",
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:earth_arrow",
+              "gourdanium:water_arrow",
+              "gourdanium:fire_arrow",
+              "gourdanium:air_arrow",
+              "gourdanium:light_arrow",
+              "gourdanium:dark_arrow",
+              "gourdanium:life_arrow",
+              "gourdanium:death_arrow",
+              "gourdanium:chaos_arrow"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

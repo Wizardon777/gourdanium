@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "ALA",
+    " L "
+  ],
+  "key": {
+    "A": "gourdanium:air_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:string",
+    "count": 8
+  }
+}

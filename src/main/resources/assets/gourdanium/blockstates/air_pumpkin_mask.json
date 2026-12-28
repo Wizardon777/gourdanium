@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "gourdanium:block/air_pumpkin_mask"
+    },
+    "facing=east": {
+      "model": "gourdanium:block/air_pumpkin_mask",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "gourdanium:block/air_pumpkin_mask",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "gourdanium:block/air_pumpkin_mask",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "stellaris"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:novite_pumpkin_seeds"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthTicks": 3600,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:novite_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "stellaris:novite_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "stellaris:novite_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:novite_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

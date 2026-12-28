@@ -1,0 +1,20 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "gourdanium:chaos",
+        "dyeable": {
+          "color_when_undyed": -2817800
+        }
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "gourdanium:chaos",
+        "dyeable": {
+          "color_when_undyed": -2817800
+        }
+      }
+    ]
+  }
+}

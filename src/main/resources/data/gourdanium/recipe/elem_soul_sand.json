@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DDD",
+    "D D",
+    "DDD"
+  ],
+  "key": {
+    "D": "gourdanium:death_element"
+  },
+  "result": {
+    "id": "minecraft:soul_sand",
+    "count": 8
+  }
+}

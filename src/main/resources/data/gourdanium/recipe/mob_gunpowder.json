@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "DFD",
+    " F "
+  ],
+  "key": {
+    "F": "gourdanium:fire_element",
+    "D": "gourdanium:death_element"
+  },
+  "result": {
+    "id": "minecraft:gunpowder",
+    "count": 6
+  }
+}

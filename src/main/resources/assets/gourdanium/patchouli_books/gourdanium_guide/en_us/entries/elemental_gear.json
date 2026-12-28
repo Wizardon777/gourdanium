@@ -1,0 +1,46 @@
+{
+  "name": "Masks & Chaos Gear",
+  "icon": "gourdanium:chaos_pumpkin_mask",
+  "category": "gourdanium:gear",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:earth_pumpkin_mask",
+      "text": "Equip any $(#1A5FB4)Elemental Pumpkin Mask$() on your head to gain passive elemental buffs and prevent Enderman aggro without obstructing your vision."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Mask Passive Buffs",
+      "text": "$(li)$(#5E2A84)Earth$(): Resistance I & Haste I$(li)$(#5E2A84)Water$(): Water Breathing & Dolphin's Grace$(li)$(#5E2A84)Fire$(): Fire Resistance$(li)$(#5E2A84)Air$(): Slow Falling & Jump Boost II$(li)$(#5E2A84)Light$(): Night Vision & Glowing$(li)$(#5E2A84)Dark$(): Invisibility & Speed I$(li)$(#5E2A84)Life$(): Regeneration I & Saturation$(li)$(#5E2A84)Death$(): Strength I & Wither Immunity"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:chaos_pumpkin_mask",
+      "text": "Combines all eight masks to grant $(#5E2A84)all 13 elemental buffs simultaneously$() (without self-Glowing), plus Wither immunity and Enderman pacification."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Chaos Chestplate",
+      "recipe": "gourdanium:chaos_pumpkin_chestplate",
+      "text": "Fire-resistant Netherite-tier protection with +3 Toughness, Knockback Resistance, and animated prismatic armor trim."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Chaos Leggings",
+      "recipe": "gourdanium:chaos_pumpkin_leggings",
+      "text": "Part of the 4-piece $(#5E2A84)Chaos Set$(). Equipping the Chaos Mask alongside all three Chaos Armor pieces grants $(#5E2A84)+10 Hearts (+20 Max Health)$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Chaos Boots",
+      "recipe": "gourdanium:chaos_pumpkin_boots",
+      "text": "Completes the $(#1A5FB4)Chaos Pumpkin Armor$() set for maximum endgame survivability."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Chaos Effect Controller",
+      "text": "While wearing the full $(#5E2A84)Chaos Set$(), press $(#E5A50A)Shift + G$() (rebindable in $(#1A5FB4)Controls -> Key Binds$()) to open the $(#5E2A84)Chaos Set Effects GUI$() and toggle any individual buff ON or OFF."
+    }
+  ]
+}

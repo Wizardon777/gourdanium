@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "EWE",
+    " E "
+  ],
+  "key": {
+    "E": "gourdanium:earth_element",
+    "W": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "minecraft:clay_ball",
+    "count": 12
+  }
+}

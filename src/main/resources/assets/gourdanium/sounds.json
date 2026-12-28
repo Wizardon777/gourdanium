@@ -1,0 +1,10 @@
+{
+  "music.gourdian_boss_theme": {
+    "sounds": [
+      {
+        "name": "gourdanium:music/gourdian_boss_theme",
+        "stream": true
+      }
+    ]
+  }
+}

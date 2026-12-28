@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NCN",
+    "C2C",
+    "NCN"
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "2": "gourdanium:growth_accelerator_t2",
+    "C": "gourdanium:chaos_element"
+  },
+  "result": {
+    "id": "gourdanium:growth_accelerator_t3",
+    "count": 1
+  }
+}

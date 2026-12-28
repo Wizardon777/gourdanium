@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:earth_pickaxe",
+    "gourdanium:water_pickaxe",
+    "gourdanium:fire_pickaxe",
+    "gourdanium:air_pickaxe",
+    "gourdanium:light_pickaxe",
+    "gourdanium:dark_pickaxe",
+    "gourdanium:life_pickaxe",
+    "gourdanium:death_pickaxe",
+    "gourdanium:chaos_pickaxe"
+  ]
+}

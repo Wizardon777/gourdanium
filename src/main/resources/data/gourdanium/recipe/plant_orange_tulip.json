@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FG ",
+    " L ",
+    "   "
+  ],
+  "key": {
+    "F": "gourdanium:fire_element",
+    "G": "gourdanium:light_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:orange_tulip",
+    "count": 4
+  }
+}

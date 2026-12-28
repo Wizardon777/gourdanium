@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:earth_sword",
+    "gourdanium:water_sword",
+    "gourdanium:fire_sword",
+    "gourdanium:air_sword",
+    "gourdanium:light_sword",
+    "gourdanium:dark_sword",
+    "gourdanium:life_sword",
+    "gourdanium:death_sword",
+    "gourdanium:chaos_sword"
+  ]
+}

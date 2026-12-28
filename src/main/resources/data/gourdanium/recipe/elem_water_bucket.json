@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WWW",
+    "WBW",
+    "WWW"
+  ],
+  "key": {
+    "W": "gourdanium:water_element",
+    "B": "minecraft:bucket"
+  },
+  "result": {
+    "id": "minecraft:water_bucket",
+    "count": 1
+  }
+}

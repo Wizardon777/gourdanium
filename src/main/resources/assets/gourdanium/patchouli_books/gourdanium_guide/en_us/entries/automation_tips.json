@@ -1,0 +1,18 @@
+{
+  "name": "Closed-Loop Automation",
+  "icon": "gourdanium:growth_accelerator_t3",
+  "category": "gourdanium:machines",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Self-Sustaining Ore Farm",
+      "text": "You can build a completely self-powered mineral farm using only Gourdanium blocks:$(br2)1. Plant a $(#5E2A84)7x7$() patch of Ore Pumpkin Stems with $(#1A5FB4)Growth Accelerators$() beneath the farmland.$(br)2. Place a $(#1A5FB4)Pumpkin Harvester$() facing the 7x7 crop level with a chest or hopper directly on top of it.$(br)3. Route a portion of harvested pumpkins or elemental essences into a $(#1A5FB4)Pumpkin Bio-Generator$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Power & Fluid Routing",
+      "text": "$(li)$(#5E2A84)Direct Power$(): Place the $(#1A5FB4)Bio-Generator$() directly touching the $(#1A5FB4)Pumpkin Harvester$() or $(#1A5FB4)DNA Smasher$()—it auto-ejects FE on all faces without needing cables.$(li)$(#5E2A84)Tool Longevity$(): Equip the Harvester with an $(#5E2A84)Unbreaking III / Mending$() or $(#1A5FB4)Chaos Pickaxe$() so it never stalls.$(li)$(#5E2A84)Silent Bases$(): Click the speaker button in each machine's top-right corner to keep multi-machine setups whisper-quiet."
+    }
+  ]
+}

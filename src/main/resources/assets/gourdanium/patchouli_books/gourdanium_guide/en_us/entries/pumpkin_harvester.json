@@ -1,0 +1,18 @@
+{
+  "name": "Pumpkin Harvester",
+  "icon": "gourdanium:pumpkin_harvester",
+  "category": "gourdanium:machines",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:pumpkin_harvester",
+      "text": "The $(#1A5FB4)Pumpkin Harvester$() scans a $(#5E2A84)7x7x1$() field directly in front of its face and mines grown ore pumpkins for $(#5E2A84)1,600 FE$() each.$(br2)Insert any $(#1A5FB4)Pickaxe$() (Enchantments like $(#5E2A84)Fortune$() and $(#5E2A84)Unbreaking$() apply!) into the tool slot. Drops collect in the 3x3 buffer and auto-export upward."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Top-Right Header Controls",
+      "text": "$(li)$(#5E2A84)Render Area$(): Toggles the cyan 7x7 boundary box and highlights the active target ore block in orange (or red if FE/pickaxe tier is too low).$(li)$(#5E2A84)Redstone Mode$(): Cycles between $(#5E2A84)Ignored$(), $(#5E2A84)On with Signal$(), and $(#5E2A84)Off with Signal$().$(li)$(#5E2A84)Silence Toggle$(): Mutes block-shearing sounds while keeping the harvester running."
+    }
+  ]
+}

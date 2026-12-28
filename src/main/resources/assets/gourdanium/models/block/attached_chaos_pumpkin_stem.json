@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/stem_fruit",
+  "textures": {
+    "stem": "gourdanium:block/chaos_pumpkin_stem",
+    "upperstem": "gourdanium:block/attached_chaos_pumpkin_stem"
+  }
+}

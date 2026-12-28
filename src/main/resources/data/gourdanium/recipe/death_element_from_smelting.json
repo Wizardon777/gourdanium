@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "death_element",
+  "ingredient": "gourdanium:death_ore",
+  "result": {
+    "id": "gourdanium:death_element",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

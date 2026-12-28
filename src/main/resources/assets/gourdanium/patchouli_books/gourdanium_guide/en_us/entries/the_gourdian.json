@@ -1,0 +1,29 @@
+{
+  "name": "The Gourdian & Heart",
+  "icon": "gourdanium:gourdian_heart",
+  "category": "gourdanium:bosses",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "The Gourdian (600 HP)",
+      "text": "An ancient Chaos-infused Pumpkin Sentinel with $(#5E2A84)600 HP$() and full potion immunity.$(br2)Summoning The Gourdian erects an $(#5E2A84)18-block Chaos Arena$(). Stepping outside triggers a $(#C01C28)15-second countdown$() before the boss despawns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Phase I & II (400 HP)",
+      "text": "$(li)$(#5E2A84)Phase I$(): Crushing Wither melee blows and elemental arrow volleys (Fire, Dark, Death, Chaos).$(li)$(#5E2A84)Phase II (<= 400 HP)$(): Leaps to the arena center, turns $(#E5A50A)immune and immobilized for 10s$(), and summons $(#1A5FB4)Zombies, Husks & Skeletons$() wearing Elemental Pumpkin Masks before unleashing $(#C01C28)Aerial Leap Slams$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Phase III (200 HP)",
+      "text": "At $(#5E2A84)<= 200 HP$(), The Gourdian leaps to the center once more, becoming $(#5E2A84)immune and immobilized for 10s$() while summoning an elite wave including $(#C01C28)2 Baby Zombies and 2 Witches$() wearing Pumpkin Masks.$(br2)When the barrier drops, The Gourdian enters $(#5E2A84)Enraged Overdrive (1.5x Attack Power)$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "gourdanium:gourdian_heart",
+      "title": "Gourdian Heart",
+      "text": "Guaranteed drop upon defeating $(#5E2A84)The Gourdian$().$(br2)Place any $(#1A5FB4)Tool, Weapon, or Armor$() in the left slot of an $(#E5A50A)Anvil$() and the $(#5E2A84)Gourdian Heart$() in the right slot ($(#26A269)15 XP Levels$()) to fully repair it and make it permanently $(#5E2A84)Unbreakable$()."
+    }
+  ]
+}

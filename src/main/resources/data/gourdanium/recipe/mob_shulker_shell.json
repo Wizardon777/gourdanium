@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "KKK",
+    "ADA",
+    "KKK"
+  ],
+  "key": {
+    "K": "gourdanium:dark_element",
+    "A": "gourdanium:air_element",
+    "D": "gourdanium:death_element"
+  },
+  "result": {
+    "id": "minecraft:shulker_shell",
+    "count": 1
+  }
+}

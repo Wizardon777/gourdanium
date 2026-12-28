@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:light_ore",
+    "gourdanium:dark_ore",
+    "gourdanium:life_ore",
+    "gourdanium:death_ore"
+  ]
+}

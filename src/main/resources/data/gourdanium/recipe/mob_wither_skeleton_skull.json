@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DKD",
+    "KSK",
+    "DDD"
+  ],
+  "key": {
+    "D": "gourdanium:death_element",
+    "K": "gourdanium:dark_element",
+    "S": "minecraft:skeleton_skull"
+  },
+  "result": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+  }
+}

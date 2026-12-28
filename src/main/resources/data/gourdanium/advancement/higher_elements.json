@@ -1,0 +1,28 @@
+{
+  "parent": "gourdanium:primal_elements",
+  "display": {
+    "icon": {
+      "id": "gourdanium:light_element"
+    },
+    "title": "Higher Forces",
+    "description": "Obtain a Tier 2 Element (Light, Dark, Life, or Death)",
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:light_element",
+              "gourdanium:dark_element",
+              "gourdanium:life_element",
+              "gourdanium:death_element"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

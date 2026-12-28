@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:earth_arrow",
+    "gourdanium:water_arrow",
+    "gourdanium:fire_arrow",
+    "gourdanium:air_arrow",
+    "gourdanium:light_arrow",
+    "gourdanium:dark_arrow",
+    "gourdanium:life_arrow",
+    "gourdanium:death_arrow",
+    "gourdanium:chaos_arrow"
+  ]
+}

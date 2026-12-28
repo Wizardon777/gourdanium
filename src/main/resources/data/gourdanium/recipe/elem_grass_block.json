@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LLL",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "L": "gourdanium:life_element",
+    "E": "gourdanium:earth_element"
+  },
+  "result": {
+    "id": "minecraft:grass_block",
+    "count": 8
+  }
+}

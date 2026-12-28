@@ -1,0 +1,19 @@
+{
+  "name": "Sanctum & Compass",
+  "icon": "gourdanium:sanctum_compass",
+  "category": "gourdanium:bosses",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Gourdian Sanctums",
+      "text": "Rare gilded-blackstone arenas generate across the Overworld, built to the exact $(#5E2A84)18-block diameter$() of The Gourdian's combat ring.$(br2)Each Sanctum features four pre-placed cardinal $(#1A5FB4)Elemental Pumpkin Masks$() facing the central crying obsidian stone\u2014place the remaining four diagonal masks, the $(#5E2A84)Chaos Pumpkin Mask$(), and use a $(#5E2A84)Chaos Element$() to awaken the boss! Two flanking chests hold elemental shards and rare loot."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:sanctum_compass",
+      "title": "Sanctum Compass",
+      "text": "Right-click in the Overworld to attune the needle to the nearest $(#5E2A84)Gourdian Sanctum$() and display its coordinates and distance."
+    }
+  ]
+}

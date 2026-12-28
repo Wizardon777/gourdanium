@@ -1,0 +1,36 @@
+{
+  "name": "Growth Blocks",
+  "icon": "gourdanium:growth_catalyst",
+  "category": "gourdanium:getting_started",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:growth_catalyst",
+      "text": "Place a $(#1A5FB4)Growth Catalyst$() directly beneath farmland to passively boost crop growth without requiring power, and to satisfy soil requirements for high-tier $(#5E2A84)Endgame Ore Seeds$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Growth Accelerator T1",
+      "recipe": "gourdanium:growth_accelerator_t1",
+      "text": "Consumes $(#5E2A84)160 FE/t$() (3,200 FE buffer) to pulse $(#5E2A84)+1 bonus growth tick$() every 10 ticks across a centered $(#5E2A84)3x3x3$() volume."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Growth Accelerator T2",
+      "recipe": "gourdanium:growth_accelerator_t2",
+      "text": "Consumes $(#5E2A84)640 FE/t$() (12,800 FE buffer) to pulse $(#5E2A84)+2 bonus growth ticks$() every 6 ticks across a centered $(#5E2A84)5x3x5$() volume."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Growth Accelerator T3",
+      "recipe": "gourdanium:growth_accelerator_t3",
+      "text": "Consumes $(#5E2A84)2,560 FE/t$() (51,200 FE buffer) to pulse $(#5E2A84)+4 bonus growth ticks$() every 3 ticks across a centered $(#5E2A84)7x5x7$() volume."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Placement & Stacking",
+      "text": "$(li)$(#5E2A84)Centered Reach$(): Accelerators pulse in all directions around themselves ($(#5E2A84)±1$() block vertically for T1/T2, $(#5E2A84)±2$() blocks for T3)—so placing one under your farmland or beside a $(#1A5FB4)7x7$() field covers the entire crop layer.$(li)$(#5E2A84)Stacking$(): Multiple accelerators overlap additively for near-instant ore pumpkin harvests.$(li)$(#5E2A84)Status Check$(): Right-click any accelerator with an empty hand to inspect its live FE buffer."
+    }
+  ]
+}

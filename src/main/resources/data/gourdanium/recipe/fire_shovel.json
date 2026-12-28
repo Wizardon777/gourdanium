@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "E",
+    "S",
+    "S"
+  ],
+  "key": {
+    "E": "gourdanium:fire_element",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "gourdanium:fire_shovel",
+    "count": 1
+  }
+}

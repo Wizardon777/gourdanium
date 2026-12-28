@@ -1,0 +1,33 @@
+{
+  "parent": "gourdanium:primal_elements",
+  "display": {
+    "icon": {
+      "id": "gourdanium:earth_pumpkin_mask"
+    },
+    "title": "Face of the Elements",
+    "description": "Craft any Elemental Pumpkin Mask",
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:earth_pumpkin_mask",
+              "gourdanium:water_pumpkin_mask",
+              "gourdanium:fire_pumpkin_mask",
+              "gourdanium:air_pumpkin_mask",
+              "gourdanium:light_pumpkin_mask",
+              "gourdanium:dark_pumpkin_mask",
+              "gourdanium:life_pumpkin_mask",
+              "gourdanium:death_pumpkin_mask",
+              "gourdanium:chaos_pumpkin_mask"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

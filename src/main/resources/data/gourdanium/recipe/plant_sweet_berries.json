@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    "LFL",
+    "   "
+  ],
+  "key": {
+    "L": "gourdanium:life_element",
+    "F": "gourdanium:fire_element"
+  },
+  "result": {
+    "id": "minecraft:sweet_berries",
+    "count": 8
+  }
+}

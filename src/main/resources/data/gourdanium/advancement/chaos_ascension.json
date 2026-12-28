@@ -1,0 +1,25 @@
+{
+  "parent": "gourdanium:higher_elements",
+  "display": {
+    "icon": {
+      "id": "gourdanium:chaos_element"
+    },
+    "title": "Chaos Ascension",
+    "description": "Obtain the Chaos Element",
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:chaos_element"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "botanypots" },
+    { "type": "neoforge:mod_loaded", "modid": "modern_industrialization" }
+  ],
+  "type": "botanypots:crop",
+  "seed": { "item": "gourdanium:antimony_pumpkin_seeds" },
+  "categories": ["dirt", "farmland"],
+  "growthTicks": 1800,
+  "display": [
+    { "type": "botanypots:aging", "block": "gourdanium:antimony_pumpkin_stem" },
+    { "type": "botanypots:simple", "block": "modern_industrialization:antimony_ore" }
+  ],
+  "drops": [
+    { "chance": 1.0, "output": { "id": "modern_industrialization:antimony_ore", "count": 1 } },
+    { "chance": 0.15, "output": { "id": "gourdanium:antimony_pumpkin_seeds", "count": 1 } }
+  ]
+}

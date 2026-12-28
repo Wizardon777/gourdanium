@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "CXC",
+    "PCP"
+  ],
+  "key": {
+    "P": "minecraft:carved_pumpkin",
+    "C": "gourdanium:chaos_element",
+    "X": "minecraft:compass"
+  },
+  "result": {
+    "id": "gourdanium:sanctum_compass",
+    "count": 1
+  }
+}

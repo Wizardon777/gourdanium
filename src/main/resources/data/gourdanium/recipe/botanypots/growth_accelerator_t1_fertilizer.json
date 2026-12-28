@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    }
+  ],
+  "type": "botanypots:fertilizer",
+  "ingredient": {
+    "item": "gourdanium:growth_accelerator_t1"
+  },
+  "minTicks": 250,
+  "maxTicks": 250
+}

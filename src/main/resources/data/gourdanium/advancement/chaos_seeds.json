@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "gourdanium:chaos_pumpkin_seeds"
+    },
+    "title": {
+      "translate": "advancements.gourdanium.chaos_seeds.title"
+    },
+    "description": {
+      "translate": "advancements.gourdanium.chaos_seeds.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_chaos": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:chaos_pumpkin_seeds"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "gourdanium:growth_catalyst",
+  "rewards": {
+    "experience": 100
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GCG",
+    "CHC",
+    "GCG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "C": "gourdanium:chaos_element",
+    "H": "gourdanium:gourdian_heart"
+  },
+  "result": {
+    "id": "gourdanium:gourdian_amulet",
+    "count": 1
+  }
+}

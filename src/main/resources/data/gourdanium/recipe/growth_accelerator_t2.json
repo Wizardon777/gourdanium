@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GLG",
+    "D1K",
+    "GXG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "1": "gourdanium:growth_accelerator_t1",
+    "L": "gourdanium:light_element",
+    "D": "gourdanium:dark_element",
+    "K": "gourdanium:life_element",
+    "X": "gourdanium:death_element"
+  },
+  "result": {
+    "id": "gourdanium:growth_accelerator_t2",
+    "count": 1
+  }
+}

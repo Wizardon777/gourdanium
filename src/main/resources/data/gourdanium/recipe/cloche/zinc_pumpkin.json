@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "alltheores"
+      }
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "immersiveengineering:cloche",
+  "input": "gourdanium:zinc_pumpkin_seeds",
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "gourdanium:zinc_pumpkin_stem"
+  },
+  "results": [
+    {
+      "id": "create:zinc_ore",
+      "count": 1
+    }
+  ],
+  "soil": [
+    "minecraft:dirt",
+    "minecraft:farmland",
+    "gourdanium:growth_catalyst"
+  ],
+  "time": 640
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WGW",
+    "G G",
+    "WGW"
+  ],
+  "key": {
+    "W": "gourdanium:water_element",
+    "G": "gourdanium:light_element"
+  },
+  "result": {
+    "id": "minecraft:prismarine_crystals",
+    "count": 4
+  }
+}

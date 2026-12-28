@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    " E ",
+    "   "
+  ],
+  "key": {
+    "D": "gourdanium:death_element",
+    "E": "gourdanium:earth_element"
+  },
+  "result": {
+    "id": "minecraft:dead_bush",
+    "count": 8
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    "gourdanium:life_ore"
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "id": "gourdanium:life_element",
+      "count": 2
+    },
+    {
+      "chance": 0.5,
+      "id": "gourdanium:life_element"
+    },
+    {
+      "chance": 0.75,
+      "id": "create:experience_nugget"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "life_element",
+  "ingredient": "gourdanium:life_ore",
+  "result": {
+    "id": "gourdanium:life_element",
+    "count": 1
+  },
+  "experience": 1.0,
+  "cookingtime": 200
+}

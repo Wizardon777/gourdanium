@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WLW",
+    "L L",
+    "WLW"
+  ],
+  "key": {
+    "W": "gourdanium:water_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:slime_ball",
+    "count": 4
+  }
+}

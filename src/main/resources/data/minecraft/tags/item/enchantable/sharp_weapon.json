@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:earth_axe",
+    "gourdanium:water_axe",
+    "gourdanium:fire_axe",
+    "gourdanium:air_axe",
+    "gourdanium:light_axe",
+    "gourdanium:dark_axe",
+    "gourdanium:life_axe",
+    "gourdanium:death_axe",
+    "gourdanium:chaos_axe"
+  ]
+}

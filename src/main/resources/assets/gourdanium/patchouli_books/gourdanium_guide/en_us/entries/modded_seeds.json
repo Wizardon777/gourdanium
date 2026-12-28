@@ -1,0 +1,28 @@
+{
+  "name": "Modded Ore Seeds",
+  "icon": "gourdanium:osmium_pumpkin_seeds",
+  "category": "gourdanium:crops",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Tech Mod Seeds",
+      "text": "When supported mods are installed, $(#1A5FB4)Gourdanium$() unlocks extra $(#1A5FB4)Ore Pumpkin Seeds$() in the $(l:gourdanium:machines/dna_smasher)Pumpkin DNA Smasher$():$(br2)$(li)$(#5E2A84)Mekanism$(): Osmium (5), Tin (3), Lead (4), Uranium (8), Fluorite (5)$(li)$(#5E2A84)Oritech & Create$(): Nickel (5), Platinum (10), Zinc (4)$(li)$(#5E2A84)AE2$(): Certus Quartz (5)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Industrial & Gems",
+      "text": "$(li)$(#5E2A84)Thermal & IE$(): Silver (5), Aluminum (4), Sulfur (4), Niter (4), Cinnabar (5), Apatite (3), Ruby (8), Sapphire (8)$(li)$(#5E2A84)AllTheOres$(): Peridot (8), Salt (3) + unified metals$(li)$(#5E2A84)Modern Ind.$(): Bauxite (4), Antimony (5), Monazite (6), Tungsten (8), Titanium (10), Iridium (12)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Space & Magic Seeds",
+      "text": "$(li)$(#5E2A84)Ad Astra & Stellaris$(): Desh (10), Ostrum (12), Novite (12), Etrium (14), Calorite (15)$(li)$(#5E2A84)Powah$(): Uraninite (7)$(li)$(#5E2A84)Occultism$(): Iesnium (12)$(li)$(#5E2A84)Draconic Evolution$(): Draconium (15)$(li)$(#5E2A84)ImmersiveOres$(): Enderium (25), Vulpus (25), Vibranium (25)$(li)$(#5E2A84)Allthemodium$(): Allthemodium (30), Vibranium (40), Unobtainium (50)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Growth Catalyst Rule",
+      "text": "Shared metals automatically unify across mods so there are never duplicate seeds in kitchen-sink packs.$(br2)$(#5E2A84)Growth Catalyst Required:$()$(br)Endgame seeds ($(#1A5FB4)Chaos$(), $(#1A5FB4)Calorite$(), $(#1A5FB4)Draconium$(), $(#1A5FB4)Enderium$(), $(#1A5FB4)Vulpus$(), $(#1A5FB4)Allthemodium$(), both $(#1A5FB4)Vibranium$() seeds, and $(#1A5FB4)Unobtainium$()) require a $(#1A5FB4)Growth Catalyst$() directly beneath their farmland."
+    }
+  ]
+}

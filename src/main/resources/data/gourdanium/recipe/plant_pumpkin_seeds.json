@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    "LGL",
+    "   "
+  ],
+  "key": {
+    "L": "gourdanium:life_element",
+    "G": "gourdanium:light_element"
+  },
+  "result": {
+    "id": "minecraft:pumpkin_seeds",
+    "count": 8
+  }
+}

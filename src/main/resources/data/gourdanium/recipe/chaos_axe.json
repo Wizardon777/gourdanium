@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "EWF",
+    "ACL",
+    "DKM"
+  ],
+  "key": {
+    "E": "gourdanium:earth_axe",
+    "W": "gourdanium:water_axe",
+    "F": "gourdanium:fire_axe",
+    "A": "gourdanium:air_axe",
+    "C": "gourdanium:chaos_element",
+    "L": "gourdanium:light_axe",
+    "D": "gourdanium:dark_axe",
+    "K": "gourdanium:life_axe",
+    "M": "gourdanium:death_axe"
+  },
+  "result": {
+    "id": "gourdanium:chaos_axe",
+    "count": 1
+  }
+}

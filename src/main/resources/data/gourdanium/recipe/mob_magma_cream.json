@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FWF",
+    "W W",
+    "FWF"
+  ],
+  "key": {
+    "F": "gourdanium:fire_element",
+    "W": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "minecraft:magma_cream",
+    "count": 4
+  }
+}

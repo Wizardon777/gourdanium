@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:chaos_pumpkin_seeds"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthTicks": 6000,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:chaos_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "gourdanium:chaos_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "gourdanium:chaos_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:chaos_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

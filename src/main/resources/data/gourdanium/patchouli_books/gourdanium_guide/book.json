@@ -1,0 +1,15 @@
+{
+  "name": "Gourdanium Almanac",
+  "landing_text": "Welcome to $(item)Gourdanium$()! Discover how to splice mineral DNA into pumpkin seeds, automate ore orchards with RF machinery, and harness the nine elemental elements.",
+  "version": "1",
+  "creative_tab": "gourdanium:gourdanium_tab",
+  "model": "patchouli:book_brown",
+  "book_texture": "patchouli:textures/gui/book_brown.png",
+  "show_progress": false,
+  "use_resource_pack": true,
+  "text_color": "1E1B18",
+  "header_color": "3B1E54",
+  "nameplate_color": "FFE082",
+  "link_color": "1A5FB4",
+  "link_hover_color": "613583"
+}

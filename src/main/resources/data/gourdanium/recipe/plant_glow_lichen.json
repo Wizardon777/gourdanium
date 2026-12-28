@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "LLL",
+    "   "
+  ],
+  "key": {
+    "G": "gourdanium:light_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:glow_lichen",
+    "count": 8
+  }
+}

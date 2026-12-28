@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "oritech"
+    }
+  ],
+  "type": "oritech:fragment_forge",
+  "itemInputs": [
+    "gourdanium:water_ore"
+  ],
+  "itemResults": [
+    {
+      "id": "gourdanium:water_element",
+      "count": 2
+    }
+  ],
+  "time": 120
+}

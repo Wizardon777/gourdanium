@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    "LEL",
+    "   "
+  ],
+  "key": {
+    "L": "gourdanium:life_element",
+    "E": "gourdanium:earth_element"
+  },
+  "result": {
+    "id": "minecraft:beetroot_seeds",
+    "count": 8
+  }
+}

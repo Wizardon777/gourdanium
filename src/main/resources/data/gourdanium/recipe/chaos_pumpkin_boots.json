@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CXC",
+    "CCC"
+  ],
+  "key": {
+    "C": "gourdanium:chaos_element",
+    "X": "minecraft:netherite_boots"
+  },
+  "result": {
+    "id": "gourdanium:chaos_pumpkin_boots",
+    "count": 1
+  }
+}

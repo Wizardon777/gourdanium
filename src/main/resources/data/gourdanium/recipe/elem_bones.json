@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "DFD",
+    " D "
+  ],
+  "key": {
+    "D": "gourdanium:death_element",
+    "F": "gourdanium:fire_element"
+  },
+  "result": {
+    "id": "minecraft:bone",
+    "count": 8
+  }
+}

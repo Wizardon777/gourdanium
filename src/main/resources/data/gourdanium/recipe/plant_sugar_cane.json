@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    " W ",
+    " L "
+  ],
+  "key": {
+    "L": "gourdanium:life_element",
+    "W": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "minecraft:sugar_cane",
+    "count": 8
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " K ",
+    "DLD",
+    " K "
+  ],
+  "key": {
+    "K": "gourdanium:dark_element",
+    "D": "gourdanium:death_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:wither_rose",
+    "count": 2
+  }
+}

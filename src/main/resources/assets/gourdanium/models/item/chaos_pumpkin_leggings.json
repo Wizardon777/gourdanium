@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gourdanium:item/chaos_pumpkin_leggings"
+  }
+}

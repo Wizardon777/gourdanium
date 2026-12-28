@@ -1,0 +1,18 @@
+{
+  "name": "Vanilla Ore Seeds",
+  "icon": "gourdanium:diamond_pumpkin_seeds",
+  "category": "gourdanium:crops",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "XP Costs (Levels)",
+      "text": "Plant Ore Pumpkin Seeds on tilled farmland with an empty dirt/grass/farmland block beside them. Once mature, the stem spawns full ore blocks!$(br2)$(li)$(#1A5FB4)Coal$(): 2 Levels$(li)$(#1A5FB4)Copper$(): 3 Levels$(li)$(#1A5FB4)Iron / Quartz$(): 4 Levels$(li)$(#1A5FB4)Redstone / Lapis$(): 5 Levels$(li)$(#1A5FB4)Gold$(): 6 Levels$(li)$(#1A5FB4)Diamond / Emerald$(): 10 Levels$(li)$(#1A5FB4)Netherite$(): 15 Levels"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "gourdanium:netherite_pumpkin_seeds",
+      "text": "Smashing $(#1A5FB4)Ancient Debris$() with Pumpkin Seeds produces $(#1A5FB4)Netherite Pumpkin Seeds$(), which grow renewable Ancient Debris blocks right on your farm!"
+    }
+  ]
+}

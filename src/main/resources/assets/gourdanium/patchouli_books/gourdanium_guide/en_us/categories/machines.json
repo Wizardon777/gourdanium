@@ -1,0 +1,6 @@
+{
+  "name": "Machines & Power",
+  "description": "Generate RF from pumpkins, splice ore DNA, and automate harvesting across a 7x7 field.",
+  "icon": "gourdanium:pumpkin_dna_smasher",
+  "sortnum": 1
+}

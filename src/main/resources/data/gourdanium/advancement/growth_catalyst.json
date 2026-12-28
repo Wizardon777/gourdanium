@@ -1,0 +1,25 @@
+{
+  "parent": "gourdanium:dna_smasher",
+  "display": {
+    "icon": {
+      "id": "gourdanium:growth_catalyst"
+    },
+    "title": "Catalytic Soil",
+    "description": "Craft a Growth Catalyst for high-tier Ore Pumpkins",
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:growth_catalyst"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

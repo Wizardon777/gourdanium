@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WEW",
+    "E E",
+    "WEW"
+  ],
+  "key": {
+    "W": "gourdanium:water_element",
+    "E": "gourdanium:earth_element"
+  },
+  "result": {
+    "id": "minecraft:prismarine_shard",
+    "count": 6
+  }
+}

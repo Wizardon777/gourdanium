@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "FLF",
+    "   "
+  ],
+  "key": {
+    "D": "gourdanium:death_element",
+    "F": "gourdanium:fire_element",
+    "L": "gourdanium:life_element"
+  },
+  "result": {
+    "id": "minecraft:nether_wart",
+    "count": 4
+  }
+}

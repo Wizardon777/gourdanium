@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "KWK",
+    " G "
+  ],
+  "key": {
+    "G": "gourdanium:light_element",
+    "K": "gourdanium:dark_element",
+    "W": "gourdanium:water_element"
+  },
+  "result": {
+    "id": "minecraft:glow_ink_sac",
+    "count": 4
+  }
+}

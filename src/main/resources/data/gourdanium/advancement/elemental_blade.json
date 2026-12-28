@@ -1,0 +1,33 @@
+{
+  "parent": "gourdanium:primal_elements",
+  "display": {
+    "icon": {
+      "id": "gourdanium:fire_sword"
+    },
+    "title": "Elemental Edge",
+    "description": "Forge an Elemental Sword",
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "gourdanium:earth_sword",
+              "gourdanium:water_sword",
+              "gourdanium:fire_sword",
+              "gourdanium:air_sword",
+              "gourdanium:light_sword",
+              "gourdanium:dark_sword",
+              "gourdanium:life_sword",
+              "gourdanium:death_sword",
+              "gourdanium:chaos_sword"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

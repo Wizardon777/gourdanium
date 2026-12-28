@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GLG",
+    " L ",
+    " E "
+  ],
+  "key": {
+    "G": "gourdanium:light_element",
+    "L": "gourdanium:life_element",
+    "E": "gourdanium:earth_element"
+  },
+  "result": {
+    "id": "minecraft:flowering_azalea",
+    "count": 2
+  }
+}

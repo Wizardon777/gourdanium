@@ -1,0 +1,17 @@
+{
+  "name": "Elemental Ores",
+  "icon": "gourdanium:earth_ore",
+  "category": "gourdanium:getting_started",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nine primordial ores can be cultivated on your farm: $(#1A5FB4)Earth$(), $(#1A5FB4)Water$(), $(#1A5FB4)Fire$(), $(#1A5FB4)Air$(), $(#1A5FB4)Light$(), $(#1A5FB4)Dark$(), $(#1A5FB4)Life$(), $(#1A5FB4)Death$(), and $(#1A5FB4)Chaos$().$(br2)These ores do not generate naturally underground—instead, infuse seeds in the $(l:gourdanium:machines/dna_smasher)Pumpkin DNA Smasher$() to grow $(l:gourdanium:crops/elemental_seeds)Elemental Ore Pumpkins$() and harvest their ores!"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "gourdanium:chaos_ore",
+      "text": "$(#1A5FB4)Chaos Ore$() is the pinnacle Tier 3 crop, grown over a $(#1A5FB4)Growth Catalyst$() using $(#1A5FB4)Chaos Pumpkin Seeds$(). Mine or smelt harvested Elemental Ores into $(#1A5FB4)Elements$() to craft catalysts, masks, swords, tools, and arrows!"
+    }
+  ]
+}

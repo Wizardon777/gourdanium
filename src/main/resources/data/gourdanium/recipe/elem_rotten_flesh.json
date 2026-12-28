@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "DED",
+    " D "
+  ],
+  "key": {
+    "D": "gourdanium:death_element",
+    "E": "gourdanium:earth_element"
+  },
+  "result": {
+    "id": "minecraft:rotten_flesh",
+    "count": 8
+  }
+}

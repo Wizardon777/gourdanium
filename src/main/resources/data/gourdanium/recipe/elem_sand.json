@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "EAE",
+    " E "
+  ],
+  "key": {
+    "E": "gourdanium:earth_element",
+    "A": "gourdanium:air_element"
+  },
+  "result": {
+    "id": "minecraft:sand",
+    "count": 12
+  }
+}

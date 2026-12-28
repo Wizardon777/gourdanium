@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
+  "key": {
+    "E": "gourdanium:earth_element"
+  },
+  "result": {
+    "id": "minecraft:dirt",
+    "count": 16
+  }
+}

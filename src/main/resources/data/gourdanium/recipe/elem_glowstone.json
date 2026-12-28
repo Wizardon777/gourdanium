@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "FGF",
+    " F "
+  ],
+  "key": {
+    "F": "gourdanium:fire_element",
+    "G": "gourdanium:light_element"
+  },
+  "result": {
+    "id": "minecraft:glowstone",
+    "count": 4
+  }
+}

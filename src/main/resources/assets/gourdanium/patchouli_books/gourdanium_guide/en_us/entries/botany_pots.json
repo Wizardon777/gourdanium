@@ -1,0 +1,12 @@
+{
+  "name": "Botany Pots & IE",
+  "icon": "gourdanium:growth_catalyst",
+  "category": "gourdanium:crops",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When $(#5E2A84)Botany Pots$() or $(#5E2A84)Immersive Engineering$() is installed, all $(#1A5FB4)Ore Pumpkin Seeds$() can be grown inside Botany Pots and Garden Cloches!$(br2)$(li)$(#1A5FB4)Growth Catalyst$() acts as a valid soil with a $(#5E2A84)1.5x$() speed modifier (and is required for endgame seeds).$(li)$(#1A5FB4)Growth Accelerators (T1\u2013T3)$() act as fertilizers in Botany Pots."
+    }
+  ]
+}

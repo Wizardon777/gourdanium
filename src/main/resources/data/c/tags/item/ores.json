@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "gourdanium:earth_ore",
+    "gourdanium:water_ore",
+    "gourdanium:fire_ore",
+    "gourdanium:air_ore",
+    "gourdanium:light_ore",
+    "gourdanium:life_ore",
+    "gourdanium:death_ore",
+    "gourdanium:dark_ore",
+    "gourdanium:chaos_ore"
+  ]
+}

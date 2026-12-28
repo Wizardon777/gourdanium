@@ -1,0 +1,8 @@
+{
+  "parent": "gourdanium:block/machine_3d_orientable",
+  "textures": {
+    "top": "#all",
+    "front": "#all",
+    "side": "#all"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ad_astra"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:calorite_pumpkin_seeds"
+  },
+  "categories": [
+    "growth_catalyst"
+  ],
+  "growthTicks": 4400,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:calorite_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "ad_astra:venus_calorite_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "ad_astra:venus_calorite_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:calorite_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WWW",
+    "WAW",
+    "WWW"
+  ],
+  "key": {
+    "W": "gourdanium:water_element",
+    "A": "gourdanium:air_element"
+  },
+  "result": {
+    "id": "minecraft:ice",
+    "count": 8
+  }
+}

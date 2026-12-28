@@ -1,0 +1,20 @@
+{
+  "name": "Gourdian Amulet & Chaos Ring",
+  "icon": "gourdanium:gourdian_amulet",
+  "category": "gourdanium:bosses",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:gourdian_amulet",
+      "title": "Gourdian Amulet",
+      "text": "Forged around a $(#5E2A84)Gourdian Heart$(). Grants $(#C01C28)+10 Extra Hearts (+20 Max Health)$() whenever carried in your $(#1A5FB4)Inventory$() or equipped in a $(#E5A50A)Necklace Curio slot$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:chaos_ring",
+      "title": "Chaos Ring",
+      "text": "Infused with $(#5E2A84)Chaos Elements$(), Netherite, and an Elytra. Grants full $(#5E2A84)Creative Flight$() whenever carried in your $(#1A5FB4)Inventory$() or equipped in a $(#E5A50A)Ring Curio slot$()."
+    }
+  ]
+}
