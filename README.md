@@ -1,22 +1,85 @@
-# Gourdanium (Minecraft 26.1.2 / NeoForge)
+# 🎃 Gourdanium
 
 ![Minecraft 26.1.2](https://img.shields.io/badge/Minecraft-26.1.2-brightgreen?style=flat&logo=minecraft) ![NeoForge 26.1.2.130](https://img.shields.io/badge/NeoForge-26.1.2.130-orange?style=flat) ![License MIT](https://img.shields.io/badge/License-MIT-blue?style=flat) [![CurseForge](https://img.shields.io/curseforge/dt/1859569?style=flat&logo=curseforge&label=CurseForge)](https://www.https://curseforge.com) [![Release](https://img.shields.io/github/v/release/Wizardon777/gourdanium?style=flat&logo=github&label=Release)](https://github.comWizardon777/gourdanium/releases)
 
-**Gourdanium** is a tech-infused mineral agriculture, elemental combat, and endgame boss mod built around pumpkins. Cultivate 19+ vanilla, elemental, and modded ore crops, automate harvesting with RF-powered pumpkin machines, forge prismatic Chaos gear, and conquer **The Gourdian** in rare Overworld Sanctums.
+**Cultivate elemental and ore-bearing pumpkins, automate closed-loop harvesting, and forge elemental gear.**
 
-## Key Features
-- **Ore Pumpkin Agriculture**: Splice ores with Pumpkin Seeds in the **Pumpkin DNA Smasher** using RF, Water, and XP to grow renewable ore blocks—including **9 Elemental Ores** (*Earth, Water, Fire, Air, Light, Dark, Life, Death, Chaos*) and modded ores (*Osmium, Tin, Lead, Silver, Nickel, Uranium, Zinc*).
-- **Pumpkin Machines & Automation**:
-  - **Pumpkin Bio-Generator**: Converts pumpkins, carved pumpkins, jack o'lanterns, pumpkin pie, and seeds into Forge Energy (FE).
-  - **Pumpkin DNA Smasher**: Infuses seeds with ore DNA and liquid/player XP.
-  - **Pumpkin Harvester**: Scans a 7x7x1 zone ahead and automatically harvests grown ore blocks into overhead inventories.
-  - **Growth Catalyst & Accelerators (T1–T3)**: Boost crop tick rates in-world and inside **Botany Pots**.
-- **Elemental & Chaos Arsenal (`Shift + G`)**:
-  - Wearable **Elemental Pumpkin Masks** & the **Chaos Pumpkin Mask** (13 combined buffs + Enderman pacification without screen overlay).
-  - **Chaos Netherite Armor Set** (`+10 Extra Hearts` full-set bonus) with an interactive **Chaos Effect Controller GUI (`Shift + G`)** to toggle individual armor, tool, and sword effects ON or OFF.
-  - **Elemental & Chaos Swords, Tools (3x3 Sneak Mining, Auto-Smelt, Magnet, Auto-Replant), and Arrows**.
-- **The Gourdian & Gourdian Sanctums**:
-  - Locate rare Overworld **Gourdian Sanctums** using the craftable **Sanctum Compass**.
-  - Complete the 8-mask ritual around a **Chaos Pumpkin Mask** with a **Chaos Element** to awaken **The Gourdian (600 HP)**, a multi-phase arena boss with custom boss music.
-  - Forge the **Gourdian Heart** in an Anvil (`15 XP levels`) to make any tool, weapon, or armor permanently **Unbreakable**, or craft the **Gourdian Amulet** (`+10 Extra Hearts`) and **Chaos Ring** (`Creative Flight`)—active from your inventory or Curios slots.
-- **Full Mod Integration**: Native support for **JEI**, **Patchouli** (*Gourdanium Guide* book), **Curios**, **Botany Pots**, and **Jade / WTHIT**.
+Gourdanium combines resource farming with clean tech automation for **Minecraft 26.1.2 (NeoForge)**. Infuse seeds with elemental essences, accelerate crop growth with Growth Catalysts and tiered Growth Accelerators, power your setup with organic pumpkin fuel, and craft potent elemental weapons, masks, and Chaos armor.
+
+![](https://media.forgecdn.net/attachments/2354/453/2026-12-07_21-55-17-png.png)
+
+## ✨ Core Features
+
+### 🌱 Elemental & Ore Pumpkin Crops
+
+*   **8 Core Elements**: Discover and cultivate **Earth, Water, Fire, Air, Light, Dark, Life**, and **Death** elemental seeds and pumpkins.
+*   **Ore-Bearing Pumpkins**: Infuse seeds to grow mutated pumpkin stems that spawn real ore blocks next to them across vanilla and modded progression tiers.
+*   **Growth Catalyst**: Place a Growth Catalyst directly beneath farmland to unlock high-tier ore crops and boost stem growth.
+*   **Chaos Tier**: Combine all eight elemental essences to unlock **Chaos Seeds**, **Chaos Pumpkins**, and endgame Chaos crafting components.
+
+### ⚙️ Automation & Tech Machines (FE)
+
+*   **Pumpkin DNA Smasher**: Infuse base seeds with raw ores, Forge Energy (FE), water, and player or piped liquid XP (`c:experience`) to create new resource-bearing pumpkin seeds.
+*   **Pumpkin Bio-Generator**: Converts pumpkins, pumpkin pies, jack o'lanterns, ore seeds, and elemental essences into FE to power your machines.
+*   **Pumpkin Harvester**: Automatically scans a **7×3×7** area using an inserted pickaxe (respecting enchantments like Fortune/Silk Touch and Unbreaking), stores drops internally, and supports Redstone modes and visual area bounds.
+*   **Growth Accelerators (Tier 1, Tier 2, Tier 3)**: Supercharge nearby crop and budding block ticks across **3×3×3** (160 FE/t), **5×3×5** (640 FE/t), and **7×5×7** (2,560 FE/t) volumes—stackable vertically for maximum throughput.
+
+### ⚔️ Elemental & Chaos Gear (`Shift + G`)
+
+*   **Elemental & Chaos Swords**: Wield specialized swords forged from each element with unique on-hit effects, culminating in the unbreakable, multi-elemental **Chaos Sword**.
+*   **Pumpkin Masks**: Equip carved Elemental & Chaos Pumpkin Masks to gain unique passive potion buffs without obscuring your vision—with the **Chaos Pumpkin Mask** combining **13 passive effects** in one helmet.
+*   **Chaos Armor**: Forge a full set of Netherite-tier Chaos Pumpkin Armor for endgame protection, mobility, and bonus maximum health (**+10 Hearts** by default).
+*   **Elemental Tools & Quiver**: Specialized elemental pickaxes, axes, shovels, hoes, and arrows featuring perks like 3×3 sneak mining, auto-smelt, magnetic drops, and auto-replanting.
+*   **Interactive Chaos Effect Controller (`Shift + G`)**: Press **`Shift + G`** (rebindable in *Controls -> Key Binds*) while wearing the full **Chaos Set** or holding a **Chaos Tool** or **Chaos Sword** to toggle individual passive buffs, mining perks, and on-hit effects **ON** or **OFF** at any time.
+
+### 👑 The Gourdian Boss, Sanctums & Mythic Relics
+
+*   **Gourdian Sanctums & Sanctum Compass**: Craft a **Sanctum Compass** to track down rare Overworld gilded-blackstone boss arenas built to the exact **18-block diameter** of The Gourdian's combat ring—complete with four pre-placed cardinal Elemental Pumpkin Masks and flanking Sanctum Treasure Chests.
+*   **The Gourdian (600 HP)**: Complete the 8-mask ritual circle around a **Chaos Pumpkin Mask** with a **Chaos Element** to awaken an ancient, multi-phase Pumpkin Sentinel with custom boss music.
+*   **Gourdian Heart**: Combine a **Gourdian Heart** with any tool, weapon, or armor piece in an **Anvil** (`15 XP levels`) to fully repair it and make it permanently **Unbreakable**.
+*   **Mythic Relics (Inventory & Curios)**: Forge the **Gourdian Amulet** (**+10 Extra Hearts**) and **Chaos Ring** (**Creative Flight**)—both active whether carried in your **Inventory** or equipped in **Curios** slots.
+
+***
+
+## 🔌 Supported Mods
+
+### UI, Recipes, Relics & Documentation
+
+*   **Just Enough Items (JEI)** — Full recipe category integration for the **Pumpkin DNA Smasher** and **Pumpkin Bio-Generator Fuel**, plus custom **Info** tabs for elemental gear, Chaos equipment, and endgame relics.
+*   **Curios API** — Dedicated Necklace and Ring slot support for the **Gourdian Amulet** and **Chaos Ring** (also works directly in your inventory).
+*   **Jade** — Live HUD tooltips for crop growth stages, Growth Catalyst status, machine energy buffers, water & XP tanks, and processing progress.
+*   **Patchouli** — Illustrated in-game **Gourdanium Guidebook** covering progression, closed-loop automation, machines, crops, Chaos gear controls, and boss encounters.
+*   **Custom Advancements** — A 25-node progression tree guiding you from your first elemental essence to **Lord of Chaos** and **Ascendant Flight**.
+
+### Modded Ores, Resources & Farming Compatibility
+
+Gourdanium automatically enables ore pumpkin crops and infusion recipes when any of the following mods are installed:
+
+*   **Ad Astra**
+*   **AllTheModium**
+*   **AllTheOres**
+*   **Applied Energistics 2 (AE2)**
+*   **Botany Pots**
+*   **Create**
+*   **Draconic Evolution**
+*   **GeOre** (works with the growth accelerators)
+*   **Immersive Engineering**
+*   **ImmersiveOres**
+*   **Mekanism**
+*   **Modern Industrialization**
+*   **Occultism**
+*   **Oritech**
+*   **Powah!**
+*   **Stellaris**
+*   **Thermal Series**
+
+***
+
+## 🛠️ Configuration
+
+Every major mechanic is configurable in `config/gourdanium-common.toml`, including machine FE rates, buffer capacities, water/XP costs, stem growth & ore spawn rates, Growth Catalyst requirements, and elemental gear bonuses.
+
+## 📋 Requirements
+
+*   **Minecraft**: 26.1.2
+*   **NeoForge**: 26.1.2.130 or newer
