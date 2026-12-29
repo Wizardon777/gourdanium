@@ -86,6 +86,11 @@ public class GourdaniumJeiPlugin implements IModPlugin {
                 Component.literal("Right-click in the Overworld to attune the needle to the nearest Gourdian Sanctum boss arena, where 4 Elemental Pumpkin Masks are already waiting on the ritual ring.")
         );
         registration.addItemStackInfo(
+                new ItemStack(ModBlocks.GOURDIAN_TROPHY.get()),
+                Component.literal("How to Obtain: Guaranteed commemorative drop when defeating The Gourdian boss. How to Use: Place anywhere in your base to emit a Sanctum Blessing aura granting Regeneration I and Haste I to nearby players within 16 blocks (right-click empty-handed for a resonant chime). Empowerment: Right-click the placed Trophy with a Gourdian Heart to permanently empower it, doubling its Sanctum Blessing range to 32 blocks.")
+        );
+
+        registration.addItemStackInfo(
                 new ItemStack(ModItems.GOURDIAN_HEART.get()),
                 Component.literal("Dropped by The Gourdian boss. Summon The Gourdian by placing a Chaos Pumpkin Mask surrounded by all 8 unique Elemental Pumpkin Masks at offsets (±3,0,0), (0,0,±3), and (±2,0,±2), then right-clicking the Chaos Pumpkin Mask with a Chaos Element. Used to craft the Gourdian Amulet and Chaos Ring.")
         );

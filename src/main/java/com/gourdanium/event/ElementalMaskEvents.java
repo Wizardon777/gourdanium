@@ -60,6 +60,17 @@ public class ElementalMaskEvents {
 
         if (player.tickCount % 20 != 0) return;
 
+        if (!player.isSpectator() && player.level() instanceof net.minecraft.server.level.ServerLevel sl) {
+            net.minecraft.core.BlockPos center = player.blockPosition();
+            for (net.minecraft.core.BlockPos bp : net.minecraft.core.BlockPos.betweenClosed(center.offset(-18, -6, -18), center.offset(18, 6, 18))) {
+                net.minecraft.world.level.block.state.BlockState bs = sl.getBlockState(bp);
+if (bs.is(com.gourdanium.registry.ModBlocks.ELEMENTAL_MASKS.get(ElementType.CHAOS).get()) && bs.getValue(ElementalPumpkinMaskBlock.GUARDED)) {
+ElementalPumpkinMaskBlock.triggerSanctumAmbush(sl, bp.immutable(), bs);
+break;
+}
+}
+}
+
         ItemStack headStack = player.getItemBySlot(EquipmentSlot.HEAD);
         boolean fullChaosSet = headStack.is(ModItems.ELEMENTAL_MASK_ITEMS.get(ElementType.CHAOS).get())
                 && player.getItemBySlot(EquipmentSlot.CHEST).is(ModItems.CHAOS_CHESTPLATE.get())
@@ -140,5 +151,35 @@ public class ElementalMaskEvents {
         ChaosGearEffect.setToolMask(event.getEntity(), ChaosGearEffect.getToolMask(event.getOriginal()));
         ChaosGearEffect.setSwordMask(event.getEntity(), ChaosGearEffect.getSwordMask(event.getOriginal()));
         if (event.getEntity() instanceof ServerPlayer sp) PacketDistributor.sendToPlayer(sp, new ChaosTogglePayload(ChaosSetEffect.getMask(sp), ChaosGearEffect.getToolMask(sp), ChaosGearEffect.getSwordMask(sp)));
+    }
+
+    @SubscribeEvent(priority = net.neoforged.bus.api.EventPriority.HIGH)
+    public static void onSanctumChestOpened(net.neoforged.neoforge.event.entity.player.PlayerInteractEvent.RightClickBlock event) {
+        if (!(event.getLevel() instanceof net.minecraft.server.level.ServerLevel sl)) return;
+        if (sl.getDifficulty() == net.minecraft.world.Difficulty.PEACEFUL) return;
+        if (!(sl.getBlockEntity(event.getPos()) instanceof net.minecraft.world.level.block.entity.RandomizableContainerBlockEntity container)) return;
+        var lt = container.getLootTable();
+        if (lt == null || !lt.identifier().equals(Identifier.fromNamespaceAndPath(Gourdanium.MOD_ID, "chests/gourdian_sanctum"))) return;
+
+        net.minecraft.core.BlockPos pos = event.getPos();
+        sl.playSound(null, pos, net.minecraft.sounds.SoundEvents.RAID_HORN.value(), net.minecraft.sounds.SoundSource.HOSTILE, 1.3F, 0.85F);
+        int[][] offsets = {{3, 0}, {-3, 0}, {0, 3}, {0, -3}};
+        int spawned = 0;
+        for (int[] off : offsets) {
+            if (spawned >= 3) break;
+            net.minecraft.core.BlockPos raw = pos.offset(off[0], 0, off[1]);
+            int topY = sl.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, raw.getX(), raw.getZ());
+            net.minecraft.core.BlockPos spawnPos = Math.abs(topY - pos.getY()) <= 4 ? new net.minecraft.core.BlockPos(raw.getX(), topY, raw.getZ()) : raw;
+            if (spawnPos.equals(pos)) continue;
+            com.gourdanium.entity.GourdianAcolyteEntity acolyte = com.gourdanium.registry.ModEntities.GOURDIAN_ACOLYTE.get().create(sl, net.minecraft.world.entity.EntitySpawnReason.STRUCTURE);
+            if (acolyte != null) {
+                acolyte.setPos(spawnPos.getX() + 0.5, spawnPos.getY(), spawnPos.getZ() + 0.5);
+                acolyte.equipSanctumGear(sl.getRandom());
+                sl.addFreshEntity(acolyte);
+                sl.sendParticles(net.minecraft.core.particles.ParticleTypes.WITCH, spawnPos.getX() + 0.5, spawnPos.getY() + 1.0, spawnPos.getZ() + 0.5, 25, 0.4, 0.6, 0.4, 0.08);
+                spawned++;
+            }
+        }
+        event.getEntity().sendOverlayMessage(net.minecraft.network.chat.Component.literal("Sanctum Acolytes rise to defend the Sanctum's treasure!").withStyle(net.minecraft.ChatFormatting.DARK_PURPLE));
     }
 }

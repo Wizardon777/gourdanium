@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "pneumaticcraft"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:compressed_iron_pumpkin_seeds"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthTicks": 2400,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:compressed_iron_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "pneumaticcraft:compressed_iron_block"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "pneumaticcraft:compressed_iron_block",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:compressed_iron_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

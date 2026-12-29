@@ -45,6 +45,15 @@
           "name": "gourdanium:gourdian_heart"
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "gourdanium:gourdian_trophy"
+        }
+      ]
     }
   ]
 }

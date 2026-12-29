@@ -10,6 +10,14 @@
       "text": "An ancient Chaos-infused Pumpkin Sentinel with $(#5E2A84)600 HP$() and full potion immunity.$(br2)Summoning The Gourdian erects an $(#5E2A84)18-block Chaos Arena$(). Stepping outside triggers a $(#C01C28)15-second countdown$() before the boss despawns."
     },
     {
+      "type": "patchouli:entity",
+      "entity": "gourdanium:gourdian",
+      "scale": 1.35,
+      "offset": 0.15,
+      "title": "The Gourdian",
+      "text": "Complete the 8-mask ritual circle around a $(#5E2A84)Chaos Pumpkin Mask$() and activate it with a $(#5E2A84)Chaos Element$()."
+    },
+    {
       "type": "patchouli:text",
       "title": "Phase I & II (400 HP)",
       "text": "$(li)$(#5E2A84)Phase I$(): Crushing Wither melee blows and elemental arrow volleys (Fire, Dark, Death, Chaos).$(li)$(#5E2A84)Phase II (<= 400 HP)$(): Leaps to the arena center, turns $(#E5A50A)immune and immobilized for 10s$(), and summons $(#1A5FB4)Zombies, Husks & Skeletons$() wearing Elemental Pumpkin Masks before unleashing $(#C01C28)Aerial Leap Slams$()."

@@ -2,7 +2,19 @@
   "type": "minecraft:jigsaw",
   "biomes": "#gourdanium:has_structure/gourdian_sanctum",
   "step": "surface_structures",
-  "spawn_overrides": {},
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "piece",
+      "spawns": [
+        {
+          "type": "gourdanium:gourdian_acolyte",
+          "weight": 10,
+          "minCount": 2,
+          "maxCount": 3
+        }
+      ]
+    }
+  },
   "terrain_adaptation": "beard_thin",
   "start_pool": "gourdanium:gourdian_sanctum/start_pool",
   "size": 1,

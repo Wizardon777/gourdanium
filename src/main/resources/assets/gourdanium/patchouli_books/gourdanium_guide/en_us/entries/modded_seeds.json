@@ -23,6 +23,11 @@
       "type": "patchouli:text",
       "title": "Growth Catalyst Rule",
       "text": "Shared metals automatically unify across mods so there are never duplicate seeds in kitchen-sink packs.$(br2)$(#5E2A84)Growth Catalyst Required:$()$(br)Endgame seeds ($(#1A5FB4)Chaos$(), $(#1A5FB4)Calorite$(), $(#1A5FB4)Draconium$(), $(#1A5FB4)Enderium$(), $(#1A5FB4)Vulpus$(), $(#1A5FB4)Allthemodium$(), both $(#1A5FB4)Vibranium$() seeds, and $(#1A5FB4)Unobtainium$()) require a $(#1A5FB4)Growth Catalyst$() directly beneath their farmland."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Extended Modded Crops",
+      "text": "Additional crops activate automatically when these mods are installed:$(br2)$(li)$(#1A5FB4)Magic & Dimensions$(): Twilight Forest (Ironwood, Knightmetal, Fiery), The Undergarden (Cloggrum, Froststeel, Utherium, Regalium), Blue Skies (Falsite, Ventium, Horizonite, Charoite, Diopside, Aquite), Ars Nouveau (Source Gem), Malum (Soulstone, Blazing Quartz)$(li)$(#1A5FB4)Tech & Gear$(): Silent Gear (Crimson Iron, Azure Silver, Bort), Extreme Reactors (Yellorite, Anglesite, Benitoite), PneumaticCraft (Compressed Iron), Replication (Replica), Forestry, Railcraft, and GregTech (Cobalt, Chromium, Neodymium)"
     }
   ]
 }

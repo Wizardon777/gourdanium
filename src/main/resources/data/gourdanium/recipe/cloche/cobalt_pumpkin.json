@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gtceu"
+    }
+  ],
+  "type": "immersiveengineering:cloche",
+  "input": "gourdanium:cobalt_pumpkin_seeds",
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "gourdanium:cobalt_pumpkin_stem"
+  },
+  "results": [
+    {
+      "id": "gtceu:cobalt_ore",
+      "count": 1
+    }
+  ],
+  "soil": [
+    "minecraft:farmland",
+    "minecraft:dirt"
+  ],
+  "time": 1200
+}

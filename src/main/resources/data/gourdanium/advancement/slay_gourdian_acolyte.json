@@ -1,0 +1,30 @@
+{
+  "parent": "gourdanium:elemental_mask",
+  "display": {
+    "icon": {
+      "id": "gourdanium:gourdian_acolyte_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.gourdanium.slay_gourdian_acolyte.title"
+    },
+    "description": {
+      "translate": "advancements.gourdanium.slay_gourdian_acolyte.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "kill_acolyte": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "gourdanium:gourdian_acolyte"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 150
+  }
+}

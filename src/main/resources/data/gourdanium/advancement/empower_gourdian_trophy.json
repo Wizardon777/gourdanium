@@ -1,0 +1,25 @@
+{
+  "parent": "gourdanium:gourdian_heart",
+  "display": {
+    "icon": {
+      "id": "gourdanium:gourdian_trophy"
+    },
+    "title": {
+      "translate": "advancements.gourdanium.empower_gourdian_trophy.title"
+    },
+    "description": {
+      "translate": "advancements.gourdanium.empower_gourdian_trophy.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "empower_trophy": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 350
+  }
+}

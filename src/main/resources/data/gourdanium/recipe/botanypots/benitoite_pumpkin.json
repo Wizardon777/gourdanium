@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "bigreactors"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:benitoite_pumpkin_seeds"
+  },
+  "categories": [
+    "growth_catalyst"
+  ],
+  "growthTicks": 4500,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:benitoite_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "bigreactors:benitoite_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "bigreactors:benitoite_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:benitoite_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

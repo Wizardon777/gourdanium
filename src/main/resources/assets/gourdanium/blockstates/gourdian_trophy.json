@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "empowered=false,facing=north": { "model": "gourdanium:block/gourdian_trophy" },
+    "empowered=false,facing=east":  { "model": "gourdanium:block/gourdian_trophy", "y": 90 },
+    "empowered=false,facing=south": { "model": "gourdanium:block/gourdian_trophy", "y": 180 },
+    "empowered=false,facing=west":  { "model": "gourdanium:block/gourdian_trophy", "y": 270 },
+    "empowered=true,facing=north":  { "model": "gourdanium:block/gourdian_trophy" },
+    "empowered=true,facing=east":   { "model": "gourdanium:block/gourdian_trophy", "y": 90 },
+    "empowered=true,facing=south":  { "model": "gourdanium:block/gourdian_trophy", "y": 180 },
+    "empowered=true,facing=west":   { "model": "gourdanium:block/gourdian_trophy", "y": 270 }
+  }
+}

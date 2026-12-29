@@ -1,0 +1,20 @@
+{
+  "name": "Gourdian Trophy",
+  "icon": "gourdanium:gourdian_trophy",
+  "category": "gourdanium:bosses",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "gourdanium:gourdian_trophy",
+      "title": "Sanctum Blessing",
+      "text": "A commemorative miniature statuette of $(#5E2A84)The Gourdian$() atop a gilded blackstone and gold pedestal, guaranteed to drop upon defeating the boss.$(br2)When placed, it radiates $(#5E2A84)Sanctum Blessing$(), granting $(#26A269)Regeneration I$() and $(#26A269)Haste I$() to all players within $(#1A5FB4)16 blocks$(). Right-click empty-handed for a resonant chime."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "gourdanium:gourdian_heart",
+      "title": "Trophy Empowerment",
+      "text": "Right-click a placed $(#5E2A84)Gourdian Trophy$() with a $(#5E2A84)Gourdian Heart$() to permanently empower it.$(br2)An empowered Trophy emits golden $(#E5A50A)End Rod$() sparkles and doubles its $(#5E2A84)Sanctum Blessing$() aura radius from 16 blocks to $(#26A269)32 blocks$()!"
+    }
+  ]
+}

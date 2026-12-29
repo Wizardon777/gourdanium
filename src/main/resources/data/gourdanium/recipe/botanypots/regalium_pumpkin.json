@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:regalium_pumpkin_seeds"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthTicks": 2400,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:regalium_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "undergarden:depthrock_regalium_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "undergarden:depthrock_regalium_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:regalium_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

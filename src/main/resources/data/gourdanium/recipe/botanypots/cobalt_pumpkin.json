@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "gtceu"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:cobalt_pumpkin_seeds"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthTicks": 2400,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:cobalt_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "gtceu:cobalt_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "gtceu:cobalt_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:cobalt_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

@@ -33,25 +33,25 @@ public enum OreCropType {
 
     // Mekanism & Shared Tech Metals
     OSMIUM("osmium", "Osmium", 0x7A9BB8, 5, List.of("mekanism"), () -> firstModdedBlock("alltheores:iridium_ore", "alltheores:deepslate_iridium_ore", "alltheores:sapphire_ore", "alltheores:deepslate_sapphire_ore", "alltheores:ruby_ore", "alltheores:deepslate_ruby_ore", "alltheores:cinnabar_ore", "alltheores:deepslate_cinnabar_ore", "alltheores:sulfur_ore", "alltheores:deepslate_sulfur_ore", "alltheores:aluminum_ore", "alltheores:deepslate_aluminum_ore", "alltheores:silver_ore", "alltheores:deepslate_silver_ore", "alltheores:zinc_ore", "alltheores:deepslate_zinc_ore", "alltheores:platinum_ore", "alltheores:deepslate_platinum_ore", "alltheores:nickel_ore", "alltheores:deepslate_nickel_ore", "alltheores:fluorite_ore", "alltheores:deepslate_fluorite_ore", "alltheores:uranium_ore", "alltheores:deepslate_uranium_ore", "alltheores:lead_ore", "alltheores:deepslate_lead_ore", "alltheores:tin_ore", "alltheores:deepslate_tin_ore", "alltheores:osmium_ore", "alltheores:deepslate_osmium_ore", "mekanism:osmium_ore", "mekanism:deepslate_osmium_ore")),
-    TIN("tin", "Tin", 0xC7D3D4, 3, List.of("mekanism", "thermal", "modern_industrialization"), () -> firstModdedBlock("mekanism:tin_ore", "mekanism:deepslate_tin_ore", "thermal:tin_ore", "thermal:deepslate_tin_ore", "modern_industrialization:tin_ore", "modern_industrialization:deepslate_tin_ore")),
-    LEAD("lead", "Lead", 0x555E70, 4, List.of("mekanism", "thermal", "immersiveengineering", "modern_industrialization"), () -> firstModdedBlock("mekanism:lead_ore", "mekanism:deepslate_lead_ore", "thermal:lead_ore", "thermal:deepslate_lead_ore", "immersiveengineering:ore_lead", "immersiveengineering:deepslate_ore_lead", "modern_industrialization:lead_ore", "modern_industrialization:deepslate_lead_ore")),
+    TIN("tin", "Tin", 0xC7D3D4, 3, List.of("mekanism", "thermal", "modern_industrialization", "forestry", "railcraft", "gtceu"), () -> firstModdedBlock("mekanism:tin_ore", "mekanism:deepslate_tin_ore", "thermal:tin_ore", "thermal:deepslate_tin_ore", "modern_industrialization:tin_ore", "modern_industrialization:deepslate_tin_ore", "forestry:tin_ore", "forestry:deepslate_tin_ore", "railcraft:tin_ore", "railcraft:deepslate_tin_ore", "gtceu:tin_ore", "gtceu:deepslate_tin_ore")),
+    LEAD("lead", "Lead", 0x555E70, 4, List.of("mekanism", "thermal", "immersiveengineering", "modern_industrialization", "railcraft", "gtceu"), () -> firstModdedBlock("mekanism:lead_ore", "mekanism:deepslate_lead_ore", "thermal:lead_ore", "thermal:deepslate_lead_ore", "immersiveengineering:ore_lead", "immersiveengineering:deepslate_ore_lead", "modern_industrialization:lead_ore", "modern_industrialization:deepslate_lead_ore", "railcraft:lead_ore", "railcraft:deepslate_lead_ore", "gtceu:lead_ore", "gtceu:deepslate_lead_ore")),
     URANIUM("uranium", "Uranium", 0x68A84C, 8, List.of("mekanism", "oritech", "immersiveengineering", "modern_industrialization"), () -> firstModdedBlock("mekanism:uranium_ore", "mekanism:deepslate_uranium_ore", "oritech:deepslate_uranium_ore", "immersiveengineering:ore_uranium", "immersiveengineering:deepslate_ore_uranium", "modern_industrialization:uranium_ore", "modern_industrialization:deepslate_uranium_ore")),
     FLUORITE("fluorite", "Fluorite", 0xD4B8E8, 5, List.of("mekanism"), () -> firstModdedBlock("mekanism:fluorite_ore", "mekanism:deepslate_fluorite_ore")),
 
     // Oritech & Shared Tech Metals
-    NICKEL("nickel", "Nickel", 0xC9B98B, 5, List.of("oritech", "thermal", "immersiveengineering", "modern_industrialization"), () -> firstModdedBlock("oritech:nickel_ore", "oritech:deepslate_nickel_ore", "thermal:nickel_ore", "thermal:deepslate_nickel_ore", "immersiveengineering:ore_nickel", "immersiveengineering:deepslate_ore_nickel", "modern_industrialization:nickel_ore", "modern_industrialization:deepslate_nickel_ore")),
+    NICKEL("nickel", "Nickel", 0xC9B98B, 5, List.of("oritech", "thermal", "immersiveengineering", "modern_industrialization", "railcraft", "gtceu"), () -> firstModdedBlock("oritech:nickel_ore", "oritech:deepslate_nickel_ore", "thermal:nickel_ore", "thermal:deepslate_nickel_ore", "immersiveengineering:ore_nickel", "immersiveengineering:deepslate_ore_nickel", "modern_industrialization:nickel_ore", "modern_industrialization:deepslate_nickel_ore", "railcraft:nickel_ore", "railcraft:deepslate_nickel_ore", "gtceu:nickel_ore", "gtceu:deepslate_nickel_ore")),
     PLATINUM("platinum", "Platinum", 0x8FE3F5, 10, List.of("oritech", "modern_industrialization"), () -> firstModdedBlock("oritech:deepslate_platinum_ore", "oritech:endstone_platinum_ore", "modern_industrialization:platinum_ore", "modern_industrialization:deepslate_platinum_ore")),
 
     // Create
-    ZINC("zinc", "Zinc", 0xB8D4C8, 4, List.of("create"), () -> firstModdedBlock("create:zinc_ore", "create:deepslate_zinc_ore")),
+    ZINC("zinc", "Zinc", 0xB8D4C8, 4, List.of("create", "railcraft", "gtceu"), () -> firstModdedBlock("create:zinc_ore", "create:deepslate_zinc_ore", "railcraft:zinc_ore", "railcraft:deepslate_zinc_ore", "gtceu:sphalerite_ore", "gtceu:deepslate_sphalerite_ore")),
 
     // Thermal, Immersive Engineering & Occultism
-    SILVER("silver", "Silver", 0xD9E4EC, 5, List.of("thermal", "immersiveengineering", "modern_industrialization", "occultism"), () -> firstModdedBlock("thermal:silver_ore", "thermal:deepslate_silver_ore", "immersiveengineering:ore_silver", "immersiveengineering:deepslate_ore_silver", "modern_industrialization:silver_ore", "modern_industrialization:deepslate_silver_ore", "occultism:silver_ore", "occultism:silver_ore_deepslate")),
+    SILVER("silver", "Silver", 0xD9E4EC, 5, List.of("thermal", "immersiveengineering", "modern_industrialization", "occultism", "railcraft", "gtceu"), () -> firstModdedBlock("thermal:silver_ore", "thermal:deepslate_silver_ore", "immersiveengineering:ore_silver", "immersiveengineering:deepslate_ore_silver", "modern_industrialization:silver_ore", "modern_industrialization:deepslate_silver_ore", "occultism:silver_ore", "occultism:silver_ore_deepslate", "railcraft:silver_ore", "railcraft:deepslate_silver_ore", "gtceu:silver_ore", "gtceu:deepslate_silver_ore")),
     ALUMINUM("aluminum", "Aluminum", 0xDCE3E8, 4, List.of("immersiveengineering"), () -> firstModdedBlock("immersiveengineering:ore_aluminum", "immersiveengineering:deepslate_ore_aluminum")),
-    SULFUR("sulfur", "Sulfur", 0xE6D645, 4, List.of("thermal"), () -> firstModdedBlock("thermal:sulfur_ore", "thermal:deepslate_sulfur_ore")),
+    SULFUR("sulfur", "Sulfur", 0xE6D645, 4, List.of("thermal", "railcraft", "gtceu"), () -> firstModdedBlock("thermal:sulfur_ore", "thermal:deepslate_sulfur_ore", "railcraft:sulfur_ore", "railcraft:deepslate_sulfur_ore", "gtceu:sulfur_ore", "gtceu:deepslate_sulfur_ore")),
     NITER("niter", "Niter", 0xEDE6DF, 4, List.of("thermal"), () -> firstModdedBlock("thermal:niter_ore", "thermal:deepslate_niter_ore")),
     CINNABAR("cinnabar", "Cinnabar", 0xC93434, 5, List.of("thermal"), () -> firstModdedBlock("thermal:cinnabar_ore", "thermal:deepslate_cinnabar_ore")),
-    APATITE("apatite", "Apatite", 0x45A5D9, 3, List.of("thermal"), () -> firstModdedBlock("thermal:apatite_ore", "thermal:deepslate_apatite_ore")),
+    APATITE("apatite", "Apatite", 0x45A5D9, 3, List.of("thermal", "forestry", "gtceu"), () -> firstModdedBlock("thermal:apatite_ore", "thermal:deepslate_apatite_ore", "forestry:apatite_ore", "forestry:deepslate_apatite_ore", "gtceu:apatite_ore", "gtceu:deepslate_apatite_ore")),
     PERIDOT("peridot", "Peridot", 0x7CE645, 8, List.of("alltheores"), () -> firstModdedBlock("alltheores:peridot_ore", "alltheores:deepslate_peridot_ore")),
     SALT("salt", "Salt", 0xF2EFE9, 3, List.of("alltheores"), () -> firstModdedBlock("alltheores:salt_ore", "alltheores:deepslate_salt_ore")),
     RUBY("ruby", "Ruby", 0xD9264B, 8, List.of("thermal"), () -> firstModdedBlock("thermal:ruby_ore", "thermal:deepslate_ruby_ore")),
@@ -84,7 +84,35 @@ public enum OreCropType {
     IMMERSIVE_VIBRANIUM("immersive_vibranium", "Vibranium", 0x26C6DA, 25, List.of("immersiveores"), () -> firstModdedBlock("immersiveores:vibranium_ore")),
     ALLTHEMODIUM("allthemodium", "Allthemodium", 0xFFD700, 30, List.of("allthemodium"), () -> firstModdedBlock("allthemodium:allthemodium_ore", "allthemodium:deepslate_allthemodium_ore")),
     VIBRANIUM("vibranium", "Vibranium", 0x00E676, 40, List.of("allthemodium"), () -> firstModdedBlock("allthemodium:nether_vibranium_ore", "allthemodium:other_vibranium_ore", "allthemodium:vibranium_ore")),
-    UNOBTAINIUM("unobtainium", "Unobtainium", 0xB388FF, 50, List.of("allthemodium"), () -> firstModdedBlock("allthemodium:end_unobtainium_ore", "allthemodium:unobtainium_ore"));
+    UNOBTAINIUM("unobtainium", "Unobtainium", 0xB388FF, 50, List.of("allthemodium"), () -> firstModdedBlock("allthemodium:end_unobtainium_ore", "allthemodium:unobtainium_ore")),
+    // Extended Mod Compatibility (v1.0.3)
+    CRIMSON_IRON("crimson_iron", "Crimson Iron", 0xD9455F, 6, List.of("silentgear"), () -> firstModdedBlock("silentgear:crimson_iron_ore", "silentgear:deepslate_crimson_iron_ore")),
+    AZURE_SILVER("azure_silver", "Azure Silver", 0x7BA4F5, 8, List.of("silentgear"), () -> firstModdedBlock("silentgear:azure_silver_ore", "silentgear:deepslate_azure_silver_ore")),
+    BORT("bort", "Bort", 0x3D4252, 7, List.of("silentgear"), () -> firstModdedBlock("silentgear:bort_ore", "silentgear:deepslate_bort_ore")),
+    YELLORITE("yellorite", "Yellorite", 0xD9E038, 7, List.of("bigreactors"), () -> firstModdedBlock("bigreactors:yellorite_ore", "bigreactors:deepslate_yellorite_ore")),
+    ANGLESITE("anglesite", "Anglesite", 0xF29F38, 12, List.of("bigreactors"), () -> firstModdedBlock("bigreactors:anglesite_ore")),
+    BENITOITE("benitoite", "Benitoite", 0x3888F2, 12, List.of("bigreactors"), () -> firstModdedBlock("bigreactors:benitoite_ore")),
+    CLOGGRUM("cloggrum", "Cloggrum", 0x8F7C6B, 5, List.of("undergarden"), () -> firstModdedBlock("undergarden:depthrock_cloggrum_ore", "undergarden:shiverstone_cloggrum_ore")),
+    FROSTSTEEL("froststeel", "Froststeel", 0x6EC4E8, 7, List.of("undergarden"), () -> firstModdedBlock("undergarden:shiverstone_froststeel_ore")),
+    UTHERIUM("utherium", "Utherium", 0xC93848, 10, List.of("undergarden"), () -> firstModdedBlock("undergarden:depthrock_utherium_ore", "undergarden:shiverstone_utherium_ore", "undergarden:tremblecrust_utherium_ore")),
+    REGALIUM("regalium", "Regalium", 0xE8B838, 9, List.of("undergarden"), () -> firstModdedBlock("undergarden:depthrock_regalium_ore", "undergarden:shiverstone_regalium_ore")),
+    FALSITE("falsite", "Falsite", 0x6A5ACD, 6, List.of("blue_skies"), () -> firstModdedBlock("blue_skies:everbright_falsite_ore")),
+    VENTIUM("ventium", "Ventium", 0xD94E38, 6, List.of("blue_skies"), () -> firstModdedBlock("blue_skies:everbright_ventium_ore")),
+    HORIZONITE("horizonite", "Horizonite", 0xF27D38, 8, List.of("blue_skies"), () -> firstModdedBlock("blue_skies:everdawn_horizonite_ore")),
+    CHAROITE("charoite", "Charoite", 0x9B59B6, 9, List.of("blue_skies"), () -> firstModdedBlock("blue_skies:everbright_charoite_ore", "blue_skies:everdawn_charoite_ore")),
+    DIOPSIDE("diopside", "Diopside", 0x45D95B, 10, List.of("blue_skies"), () -> firstModdedBlock("blue_skies:everbright_diopside_ore", "blue_skies:everdawn_diopside_ore")),
+    AQUITE("aquite", "Aquite", 0x38C8F2, 7, List.of("blue_skies"), () -> firstModdedBlock("blue_skies:everbright_aquite_ore", "blue_skies:everdawn_aquite_ore")),
+    IRONWOOD("ironwood", "Ironwood", 0x8B7355, 6, List.of("twilightforest"), () -> firstModdedBlock("twilightforest:ironwood_block")),
+    KNIGHTMETAL("knightmetal", "Knightmetal", 0x94B898, 9, List.of("twilightforest"), () -> firstModdedBlock("twilightforest:knightmetal_block")),
+    FIERY("fiery", "Fiery", 0xE84C22, 12, List.of("twilightforest"), () -> firstModdedBlock("twilightforest:fiery_block")),
+    COMPRESSED_IRON("compressed_iron", "Compressed Iron", 0x525866, 7, List.of("pneumaticcraft"), () -> firstModdedBlock("pneumaticcraft:compressed_iron_block")),
+    REPLICA("replica", "Replica", 0x4CE6C8, 12, List.of("replication"), () -> firstModdedBlock("replication:deepslate_replica_ore", "replication:replica_ore")),
+    SOURCE_GEM("source_gem", "Source Gem", 0xB852F2, 6, List.of("ars_nouveau"), () -> firstModdedBlock("ars_nouveau:source_gem_block")),
+    SOULSTONE("soulstone", "Soulstone", 0x8A3878, 6, List.of("malum"), () -> firstModdedBlock("malum:soulstone_ore", "malum:deepslate_soulstone_ore")),
+    BLAZING_QUARTZ("blazing_quartz", "Blazing Quartz", 0xF29438, 7, List.of("malum"), () -> firstModdedBlock("malum:blazing_quartz_ore")),
+    COBALT("cobalt", "Cobalt", 0x2858D9, 8, List.of("railcraft", "gtceu"), () -> firstModdedBlock("gtceu:cobalt_ore", "gtceu:deepslate_cobalt_ore", "railcraft:cobalt_ore", "railcraft:deepslate_cobalt_ore")),
+    CHROMIUM("chromium", "Chromium", 0xE6A8D7, 10, List.of("gtceu"), () -> firstModdedBlock("gtceu:chromite_ore", "gtceu:deepslate_chromite_ore")),
+    NEODYMIUM("neodymium", "Neodymium", 0x6E5D75, 10, List.of("gtceu"), () -> firstModdedBlock("gtceu:neodymium_ore", "gtceu:deepslate_neodymium_ore")),;
 
     private final String id;
     private final String displayName;
@@ -123,6 +151,6 @@ if (!anyLoaded) return false;
 Block b = getOreBlock();
 return b != null && b != Blocks.AIR;
 }
-public boolean requiresGrowthCatalyst() { return this == CHAOS || this == DRACONIUM || this == ALLTHEMODIUM || this == VIBRANIUM || this == UNOBTAINIUM || this == ENDERIUM || this == VULPUS || this == IMMERSIVE_VIBRANIUM || this == CALORITE; }
+public boolean requiresGrowthCatalyst() { return this == CHAOS || this == DRACONIUM || this == ALLTHEMODIUM || this == VIBRANIUM || this == UNOBTAINIUM || this == ENDERIUM || this == VULPUS || this == IMMERSIVE_VIBRANIUM || this == CALORITE || this == ANGLESITE || this == BENITOITE || this == UTHERIUM || this == DIOPSIDE || this == FIERY || this == REPLICA || this == CHROMIUM || this == NEODYMIUM; }
     public Block getOreBlock() { return oreSupplier.get(); }
 }

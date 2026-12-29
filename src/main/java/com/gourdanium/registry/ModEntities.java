@@ -1,6 +1,7 @@
 package com.gourdanium.registry;
 
 import com.gourdanium.Gourdanium;
+import com.gourdanium.entity.GourdianAcolyteEntity;
 import com.gourdanium.entity.GourdianEntity;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
@@ -24,6 +25,15 @@ public class ModEntities {
                     .clientTrackingRange(10)
                     .fireImmune()
                     .build(GOURDIAN_KEY));
+
+    public static final ResourceKey<EntityType<?>> GOURDIAN_ACOLYTE_KEY =
+            ResourceKey.create(Registries.ENTITY_TYPE, Identifier.fromNamespaceAndPath(Gourdanium.MOD_ID, "gourdian_acolyte"));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<GourdianAcolyteEntity>> GOURDIAN_ACOLYTE =
+            ENTITY_TYPES.register("gourdian_acolyte", () -> EntityType.Builder.of(GourdianAcolyteEntity::new, MobCategory.MONSTER)
+                    .sized(0.6F, 1.95F)
+                    .clientTrackingRange(8)
+                    .build(GOURDIAN_ACOLYTE_KEY));
 
     public static void register(IEventBus eventBus) {
         ENTITY_TYPES.register(eventBus);

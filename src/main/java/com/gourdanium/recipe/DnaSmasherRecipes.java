@@ -36,7 +36,12 @@ public class DnaSmasherRecipes {
             case LAPIS -> List.of(Items.LAPIS_ORE, Items.DEEPSLATE_LAPIS_ORE);
             case DIAMOND -> List.of(Items.DIAMOND_ORE, Items.DEEPSLATE_DIAMOND_ORE);
             case EMERALD -> List.of(Items.EMERALD_ORE, Items.DEEPSLATE_EMERALD_ORE);
-            case VIBRANIUM, IMMERSIVE_VIBRANIUM -> List.of(crop.getOreBlock().asItem());
+            case IRONWOOD -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse("twilightforest:raw_ironwood")).orElse(Items.AIR), crop.getOreBlock().asItem());
+case KNIGHTMETAL -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse("twilightforest:knightmetal_ingot")).orElse(Items.AIR), crop.getOreBlock().asItem());
+case FIERY -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse("twilightforest:fiery_ingot")).orElse(Items.AIR), crop.getOreBlock().asItem());
+case COMPRESSED_IRON -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse("pneumaticcraft:ingot_iron_compressed")).orElse(Items.AIR), crop.getOreBlock().asItem());
+case SOURCE_GEM -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse("ars_nouveau:source_gem")).orElse(Items.AIR), crop.getOreBlock().asItem());
+case VIBRANIUM, IMMERSIVE_VIBRANIUM -> List.of(crop.getOreBlock().asItem());
             default -> {
                 Set<Item> items = new LinkedHashSet<>();
                 items.add(crop.getOreBlock().asItem());

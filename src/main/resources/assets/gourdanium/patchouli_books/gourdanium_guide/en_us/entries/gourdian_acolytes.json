@@ -1,0 +1,20 @@
+{
+  "name": "Gourdian Acolytes",
+  "icon": "gourdanium:gourdian_acolyte_spawn_egg",
+  "category": "gourdanium:bosses",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Sanctum Guardians",
+      "text": "$(#5E2A84)Gourdian Acolytes$() (36 HP) are armored cultist defenders sworn to protect $(#5E2A84)Gourdian Sanctums$().$(br2)Opening an unopened Sanctum treasure chest triggers a $(#C01C28)3-Acolyte ambush$() accompanied by a raid horn blast. Each Acolyte enters battle wearing a random $(#1A5FB4)Elemental Pumpkin Mask$() and wielding a matching $(#1A5FB4)Elemental Sword$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "gourdanium:gourdian_acolyte",
+      "scale": 0.9,
+      "title": "Gourdian Acolyte",
+      "text": "Defeating a $(#5E2A84)Gourdian Acolyte$() drops $(#26A269)1–3 random Elemental Essences$(), helping you gather the masks needed for the boss ritual."
+    }
+  ]
+}

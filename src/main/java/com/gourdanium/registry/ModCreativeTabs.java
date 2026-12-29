@@ -27,6 +27,8 @@ public class ModCreativeTabs {
                 output.accept(ModItems.CHAOS_LEGGINGS.get());
                 output.accept(ModItems.CHAOS_BOOTS.get());
                 output.accept(ModItems.GOURDIAN_HEART.get());
+                output.accept(ModItems.GOURDIAN_TROPHY.get());
+                output.accept(ModItems.GOURDIAN_ACOLYTE_SPAWN_EGG.get());
                 output.accept(ModItems.GOURDIAN_AMULET.get());
                 output.accept(ModItems.CHAOS_RING.get());
                 output.accept(ModItems.SANCTUM_COMPASS.get());

@@ -35,6 +35,8 @@ import java.util.Map;
 
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Gourdanium.MOD_ID);
+    public static final DeferredItem<BlockItem> GOURDIAN_TROPHY = ITEMS.registerSimpleBlockItem("gourdian_trophy", ModBlocks.GOURDIAN_TROPHY, props -> props.rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant());
+    public static final DeferredItem<Item> GOURDIAN_ACOLYTE_SPAWN_EGG = ITEMS.registerItem("gourdian_acolyte_spawn_egg", props -> new net.minecraft.world.item.SpawnEggItem(props.spawnEgg(ModEntities.GOURDIAN_ACOLYTE.get())));
     public static final DeferredItem<Item> GOURDIAN_HEART = ITEMS.registerItem("gourdian_heart", props -> new Item(props.rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant().stacksTo(1)));
     public static final DeferredItem<Item> GOURDIAN_AMULET = ITEMS.registerItem("gourdian_amulet", props -> new Item(props.rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant().stacksTo(1)));
     public static final DeferredItem<Item> CHAOS_RING = ITEMS.registerItem("chaos_ring", props -> new Item(props.rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant().stacksTo(1)));

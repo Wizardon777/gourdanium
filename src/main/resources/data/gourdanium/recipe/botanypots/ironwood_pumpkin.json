@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:ironwood_pumpkin_seeds"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthTicks": 2400,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:ironwood_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "twilightforest:ironwood_block"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "twilightforest:ironwood_block",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:ironwood_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

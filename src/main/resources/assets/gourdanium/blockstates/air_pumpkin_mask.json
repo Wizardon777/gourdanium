@@ -1,17 +1,32 @@
 {
   "variants": {
-    "facing=north": {
+    "facing=north,guarded=true": {
       "model": "gourdanium:block/air_pumpkin_mask"
     },
-    "facing=east": {
+    "facing=north,guarded=false": {
+      "model": "gourdanium:block/air_pumpkin_mask"
+    },
+    "facing=east,guarded=true": {
       "model": "gourdanium:block/air_pumpkin_mask",
       "y": 90
     },
-    "facing=south": {
+    "facing=east,guarded=false": {
+      "model": "gourdanium:block/air_pumpkin_mask",
+      "y": 90
+    },
+    "facing=south,guarded=true": {
       "model": "gourdanium:block/air_pumpkin_mask",
       "y": 180
     },
-    "facing=west": {
+    "facing=south,guarded=false": {
+      "model": "gourdanium:block/air_pumpkin_mask",
+      "y": 180
+    },
+    "facing=west,guarded=true": {
+      "model": "gourdanium:block/air_pumpkin_mask",
+      "y": 270
+    },
+    "facing=west,guarded=false": {
       "model": "gourdanium:block/air_pumpkin_mask",
       "y": 270
     }

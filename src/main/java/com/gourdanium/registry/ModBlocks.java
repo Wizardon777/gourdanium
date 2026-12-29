@@ -4,6 +4,7 @@ import com.gourdanium.Gourdanium;
 import com.gourdanium.block.AttachedOreStemBlock;
 import com.gourdanium.block.BioGeneratorBlock;
 import com.gourdanium.block.DnaSmasherBlock;
+import com.gourdanium.block.GourdianTrophyBlock;
 import com.gourdanium.block.GrowthAcceleratorBlock;
 import com.gourdanium.block.ElementalPumpkinMaskBlock;
 import com.gourdanium.block.OreStemBlock;
@@ -29,6 +30,8 @@ public class ModBlocks {
     public static final Map<ElementType, DeferredBlock<ElementalPumpkinMaskBlock>> ELEMENTAL_MASKS = new EnumMap<>(ElementType.class);
     public static final Map<OreCropType, DeferredBlock<OreStemBlock>> ORE_STEMS = new EnumMap<>(OreCropType.class);
     public static final Map<OreCropType, DeferredBlock<AttachedOreStemBlock>> ATTACHED_ORE_STEMS = new EnumMap<>(OreCropType.class);
+
+    public static final DeferredBlock<GourdianTrophyBlock> GOURDIAN_TROPHY = BLOCKS.registerBlock("gourdian_trophy", GourdianTrophyBlock::new, () -> BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).strength(2.5F, 1200.0F).sound(SoundType.AMETHYST).lightLevel(_ -> 7).noOcclusion());
 
     public static final DeferredBlock<DnaSmasherBlock> PUMPKIN_DNA_SMASHER = BLOCKS.registerBlock(
             "pumpkin_dna_smasher",

@@ -62,7 +62,7 @@ public class GourdaniumClient {
     }
 
     @SubscribeEvent
-    public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) { event.registerEntityRenderer(ModEntities.GOURDIAN.get(), GourdianRenderer::new); }
+    public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) { event.registerEntityRenderer(ModEntities.GOURDIAN.get(), GourdianRenderer::new); event.registerEntityRenderer(ModEntities.GOURDIAN_ACOLYTE.get(), GourdianAcolyteRenderer::new); }
 
     @SubscribeEvent
     public static void registerLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) { event.registerLayerDefinition(GourdianModel.LAYER_LOCATION, GourdianModel::createBodyLayer); }

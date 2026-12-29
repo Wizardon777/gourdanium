@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:fiery_pumpkin_seeds"
+  },
+  "categories": [
+    "growth_catalyst"
+  ],
+  "growthTicks": 4500,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:fiery_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "twilightforest:fiery_block"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "twilightforest:fiery_block",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:fiery_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}
