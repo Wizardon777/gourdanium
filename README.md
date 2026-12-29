@@ -1,5 +1,6 @@
 # 🎃 Gourdanium
 
+![Minecraft 26.1.2](https://img.shields.io/badge/Minecraft-26.1.2-brightgreen?style=flat&logo=minecraft) ![NeoForge 26.1.2.130](https://img.shields.io/badge/NeoForge-26.1.2.130-orange?style=flat) ![License MIT](https://img.shields.io/badge/License-MIT-blue?style=flat) [![CurseForge](https://img.shields.io/curseforge/dt/1859569?style=flat&logo=curseforge&label=CurseForge)](https://curseforge.com://curseforge.com) [![Release](https://img.shields.io/github/v/release/Wizardon777/gourdanium?style=flat&logo=github&label=Release)](https://github.com)
 # Gourdanium (Minecraft 26.1.2 / NeoForge)
 
 **Cultivate elemental and ore-bearing pumpkins, automate closed-loop harvesting, and forge elemental gear.**
