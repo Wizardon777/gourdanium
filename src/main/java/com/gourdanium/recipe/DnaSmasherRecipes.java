@@ -28,6 +28,14 @@ public class DnaSmasherRecipes {
             case LIFE -> List.of(Items.BEEF, Items.PORKCHOP, Items.CHICKEN, Items.MUTTON, Items.RABBIT, Items.COD, Items.SALMON, Items.TROPICAL_FISH, Items.PUFFERFISH);
             case DEATH -> List.of(Items.ROTTEN_FLESH, Items.BONE);
             case CHAOS -> List.of(Items.NETHER_STAR);
+            case COLORFUL -> {
+                Set<Item> dyes = new LinkedHashSet<>();
+                TagKey<Item> dyeTag = TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath("c", "dyes"));
+                for (Holder<Item> holder : BuiltInRegistries.ITEM.getTagOrEmpty(dyeTag)) dyes.add(holder.value());
+                if (dyes.isEmpty()) dyes.addAll(List.of(Items.WHITE_DYE, Items.ORANGE_DYE, Items.MAGENTA_DYE, Items.LIGHT_BLUE_DYE, Items.YELLOW_DYE, Items.LIME_DYE, Items.PINK_DYE, Items.GRAY_DYE, Items.LIGHT_GRAY_DYE, Items.CYAN_DYE, Items.PURPLE_DYE, Items.BLUE_DYE, Items.BROWN_DYE, Items.GREEN_DYE, Items.RED_DYE, Items.BLACK_DYE));
+                dyes.remove(Items.AIR);
+                yield new ArrayList<>(dyes);
+            }
             case COAL -> List.of(Items.COAL_ORE, Items.DEEPSLATE_COAL_ORE);
             case COPPER -> List.of(Items.COPPER_ORE, Items.DEEPSLATE_COPPER_ORE);
             case IRON -> List.of(Items.IRON_ORE, Items.DEEPSLATE_IRON_ORE);
@@ -41,6 +49,8 @@ case KNIGHTMETAL -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse(
 case FIERY -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse("twilightforest:fiery_ingot")).orElse(Items.AIR), crop.getOreBlock().asItem());
 case COMPRESSED_IRON -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse("pneumaticcraft:ingot_iron_compressed")).orElse(Items.AIR), crop.getOreBlock().asItem());
 case SOURCE_GEM -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse("ars_nouveau:source_gem")).orElse(Items.AIR), crop.getOreBlock().asItem());
+case PULSATING_CRYSTAL -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse("enderio:pulsating_crystal")).orElse(Items.AIR), crop.getOreBlock().asItem());
+case VIBRANT_CRYSTAL -> List.of(BuiltInRegistries.ITEM.getOptional(Identifier.parse("enderio:vibrant_crystal")).orElse(Items.AIR), crop.getOreBlock().asItem());
 case VIBRANIUM, IMMERSIVE_VIBRANIUM -> List.of(crop.getOreBlock().asItem());
             default -> {
                 Set<Item> items = new LinkedHashSet<>();
@@ -53,7 +63,7 @@ case VIBRANIUM, IMMERSIVE_VIBRANIUM -> List.of(crop.getOreBlock().asItem());
         };
     }
 
-    public static int getInputCountFor(OreCropType crop) { return (crop == OreCropType.WATER || crop == OreCropType.FIRE || crop == OreCropType.CHAOS) ? 1 : 8; }
+    public static int getInputCountFor(OreCropType crop) { if (crop == OreCropType.COLORFUL) return 64; return (crop == OreCropType.WATER || crop == OreCropType.FIRE || crop == OreCropType.CHAOS) ? 1 : 8; }
 
     public static List<Item> getRequiredSeedsFor(OreCropType crop) {
         return switch (crop) {

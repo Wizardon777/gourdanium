@@ -31,6 +31,7 @@ public class ModBlocks {
     public static final Map<OreCropType, DeferredBlock<OreStemBlock>> ORE_STEMS = new EnumMap<>(OreCropType.class);
     public static final Map<OreCropType, DeferredBlock<AttachedOreStemBlock>> ATTACHED_ORE_STEMS = new EnumMap<>(OreCropType.class);
 
+    public static final DeferredBlock<Block> COLORFUL_ORE = BLOCKS.registerBlock("colorful_ore", props -> new DropExperienceBlock(UniformInt.of(2, 5), props), () -> BlockBehaviour.Properties.of().mapColor(MapColor.STONE).requiresCorrectToolForDrops().strength(3.0F, 3.0F).sound(SoundType.STONE));
     public static final DeferredBlock<GourdianTrophyBlock> GOURDIAN_TROPHY = BLOCKS.registerBlock("gourdian_trophy", GourdianTrophyBlock::new, () -> BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).strength(2.5F, 1200.0F).sound(SoundType.AMETHYST).lightLevel(_ -> 7).noOcclusion());
 
     public static final DeferredBlock<DnaSmasherBlock> PUMPKIN_DNA_SMASHER = BLOCKS.registerBlock(

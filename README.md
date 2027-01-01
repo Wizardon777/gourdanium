@@ -17,6 +17,7 @@ Gourdanium combines resource farming with clean tech automation for **Minecraft 
 *   **Ore-Bearing Pumpkins**: Infuse seeds to grow mutated pumpkin stems that spawn real ore blocks next to them across vanilla and modded progression tiers.
 *   **Growth Catalyst**: Place a Growth Catalyst directly beneath farmland to unlock high-tier ore crops and boost stem growth.
 *   **Chaos Tier**: Combine all eight elemental essences to unlock **Chaos Seeds**, **Chaos Pumpkins**, and endgame Chaos crafting components.
+*   **Colorful Ore & Universal Dye Crafting**: Infuse **Pumpkin Seeds** with **64x of any Dye** in the **Pumpkin DNA Smasher** to create **Colorful Pumpkin Seeds** to grow **Colorful Ore** and harvest **Colorful Elements**, which shape into **8x of any of the 16 vanilla dyes** with no other ingredients required.
 
 ### ⚙ Automation & Tech Machines (FE)
 
@@ -28,6 +29,7 @@ Gourdanium combines resource farming with clean tech automation for **Minecraft 
 ### ⚔ Elemental & Chaos Gear (`Shift + G`)
 
 *   **Elemental & Chaos Swords**: Wield specialized swords forged from each element with unique on-hit effects, culminating in the unbreakable, multi-elemental **Chaos Sword**.
+*   **Chaos Bow & Gourdian Staff**: Forge the unbreakable **Chaos Bow** (3x draw speed, 3x power, auto-fire, built-in Chaos Infinity, and full bow enchantment support) and the **Gourdian Staff** (launches explosive **Fireballs** on Right-Click and calls down a **Lightning & Flame meteor strike** on Sneak + Right-Click).
 *   **Pumpkin Masks**: Equip carved Elemental & Chaos Pumpkin Masks to gain unique passive potion buffs without obscuring your vision—with the **Chaos Pumpkin Mask** combining **13 passive effects** in one helmet.
 *   **Chaos Armor**: Forge a full set of Netherite-tier Chaos Pumpkin Armor for endgame protection, mobility, and bonus maximum health (**+10 Hearts** by default).
 *   **Elemental Tools & Quiver**: Specialized elemental pickaxes, axes, shovels, hoes, and arrows featuring perks like 3×3 sneak mining, auto-smelt, magnetic drops, and auto-replanting.
@@ -62,31 +64,36 @@ Gourdanium automatically enables ore pumpkin crops and infusion recipes when any
 *   **AllTheModium**
 *   **AllTheOres**
 *   **Applied Energistics 2 (AE2)**
+*   **Ars Nouveau**
+*   **Blue Skies**
 *   **Botany Pots**
 *   **Create**
+*   **Deeper and Darker**
 *   **Draconic Evolution**
+*   **Ender IO**
+*   **Extreme Reactors**
+*   **Forbidden & Arcanus**
+*   **Forestry**
 *   **GeOre** (works with the growth accelerators)
+*   **GregTech (GTCEu)**
 *   **Immersive Engineering**
 *   **ImmersiveOres**
+*   **LTX Industries** (including **LTX Grinder** ore processing for all Elemental Ores & Colorful Ore)
+*   **Malum**
 *   **Mekanism**
 *   **Modern Industrialization**
 *   **Occultism**
 *   **Oritech**
-*   **Powah!**
-*   **Stellaris**
-*   **Ars Nouveau**
-*   **Blue Skies**
-*   **Extreme Reactors**
-*   **Forestry**
-*   **GregTech (GTCEu)**
-*   **Malum**
 *   **PneumaticCraft: Repressurized**
+*   **Powah!**
 *   **Railcraft**
 *   **Replication**
 *   **Silent Gear**
+*   **Stellaris**
+*   **The Aether**
 *   **The Undergarden**
-*   **Twilight Forest**
 *   **Thermal Series**
+*   **Twilight Forest**
 
 ***
 

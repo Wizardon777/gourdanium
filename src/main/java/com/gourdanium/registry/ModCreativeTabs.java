@@ -32,6 +32,10 @@ public class ModCreativeTabs {
                 output.accept(ModItems.GOURDIAN_AMULET.get());
                 output.accept(ModItems.CHAOS_RING.get());
                 output.accept(ModItems.SANCTUM_COMPASS.get());
+                output.accept(ModItems.CHAOS_BOW.get());
+                output.accept(ModItems.GOURDIAN_STAFF.get());
+                output.accept(ModItems.COLORFUL_ORE_ITEM.get());
+                output.accept(ModItems.COLORFUL_ELEMENT.get());
                 output.accept(ModItems.PUMPKIN_BIO_GENERATOR_ITEM.get());
                 output.accept(ModItems.PUMPKIN_HARVESTER_ITEM.get());
                 for (ElementType element : ElementType.values()) {

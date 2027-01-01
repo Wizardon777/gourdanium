@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "colorful_element",
+  "ingredient": "gourdanium:colorful_ore",
+  "result": {
+    "id": "gourdanium:colorful_element",
+    "count": 1
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

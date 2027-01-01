@@ -1,0 +1,18 @@
+{
+  "name": "Gourdian Staff",
+  "icon": "gourdanium:gourdian_staff",
+  "category": "gourdanium:gear",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Gourdian Staff",
+      "text": "The $(#5E2A84)Gourdian Staff$() channels the fiery wrath of $(#5E2A84)The Gourdian$() and never breaks.$(br2)$(li)$(#1A5FB4)Right-Click$(): Launches an explosive Fireball.$(li)$(#1A5FB4)Sneak + Right-Click$(): Calls down a Lightning & Flame meteor strike at your cursor."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:gourdian_staff",
+      "text": "Craft with a Gourdian Heart, Chaos Elements, and Blaze Rods, or claim it as a rare drop from $(#5E2A84)The Gourdian$()."
+    }
+  ]
+}

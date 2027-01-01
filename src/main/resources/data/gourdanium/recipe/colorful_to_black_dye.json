@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "# #"
+  ],
+  "key": {
+    "#": "gourdanium:colorful_element"
+  },
+  "result": {
+    "id": "minecraft:black_dye",
+    "count": 8
+  }
+}

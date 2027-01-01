@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " CH",
+    " BC",
+    "B  "
+  ],
+  "key": {
+    "C": "gourdanium:chaos_element",
+    "H": "gourdanium:gourdian_heart",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "gourdanium:gourdian_staff",
+    "count": 1
+  }
+}

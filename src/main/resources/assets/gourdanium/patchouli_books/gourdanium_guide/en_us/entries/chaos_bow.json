@@ -1,0 +1,18 @@
+{
+  "name": "Chaos Bow",
+  "icon": "gourdanium:chaos_bow",
+  "category": "gourdanium:gear",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Chaos Bow",
+      "text": "The $(#5E2A84)Chaos Bow$() is an unbreakable, fire-resistant ranged weapon forged with Chaos magic.$(br2)$(li)Draws $(#1A5FB4)3x faster$() and deals $(#1A5FB4)3x power$().$(li)$(#1A5FB4)Auto-fires$() at full draw while holding Right-Click.$(li)Built-in $(#5E2A84)Chaos Infinity$() fires Chaos Arrows with zero ammo and accepts all Bow enchantments."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:chaos_bow",
+      "text": "Infuse a vanilla Bow with a Gourdian Heart, Chaos Elements, and String."
+    }
+  ]
+}

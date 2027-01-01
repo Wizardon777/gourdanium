@@ -9,6 +9,8 @@ import com.gourdanium.item.ElementalHoeItem;
 import com.gourdanium.item.ElementalPickaxeItem;
 import com.gourdanium.item.ElementalShovelItem;
 import com.gourdanium.item.ElementalSwordItem;
+import com.gourdanium.item.ChaosBowItem;
+import com.gourdanium.item.GourdianStaffItem;
 import com.gourdanium.item.SanctumCompassItem;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
@@ -35,11 +37,15 @@ import java.util.Map;
 
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Gourdanium.MOD_ID);
+    public static final DeferredItem<BlockItem> COLORFUL_ORE_ITEM = ITEMS.registerSimpleBlockItem(ModBlocks.COLORFUL_ORE);
+    public static final DeferredItem<Item> COLORFUL_ELEMENT = ITEMS.registerSimpleItem("colorful_element");
     public static final DeferredItem<BlockItem> GOURDIAN_TROPHY = ITEMS.registerSimpleBlockItem("gourdian_trophy", ModBlocks.GOURDIAN_TROPHY, props -> props.rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant());
     public static final DeferredItem<Item> GOURDIAN_ACOLYTE_SPAWN_EGG = ITEMS.registerItem("gourdian_acolyte_spawn_egg", props -> new net.minecraft.world.item.SpawnEggItem(props.spawnEgg(ModEntities.GOURDIAN_ACOLYTE.get())));
     public static final DeferredItem<Item> GOURDIAN_HEART = ITEMS.registerItem("gourdian_heart", props -> new Item(props.rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant().stacksTo(1)));
     public static final DeferredItem<Item> GOURDIAN_AMULET = ITEMS.registerItem("gourdian_amulet", props -> new Item(props.rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant().stacksTo(1)));
     public static final DeferredItem<Item> CHAOS_RING = ITEMS.registerItem("chaos_ring", props -> new Item(props.rarity(net.minecraft.world.item.Rarity.EPIC).fireResistant().stacksTo(1)));
+    public static final DeferredItem<Item> CHAOS_BOW = ITEMS.registerItem("chaos_bow", ChaosBowItem::new);
+    public static final DeferredItem<Item> GOURDIAN_STAFF = ITEMS.registerItem("gourdian_staff", GourdianStaffItem::new);
     public static final DeferredItem<Item> SANCTUM_COMPASS = ITEMS.registerItem("sanctum_compass", props -> new SanctumCompassItem(props.rarity(net.minecraft.world.item.Rarity.RARE).fireResistant().stacksTo(1)));
     public static final Map<ElementType, DeferredItem<BlockItem>> ELEMENTAL_ORE_ITEMS = new EnumMap<>(ElementType.class);
     public static final Map<ElementType, DeferredItem<Item>> ELEMENTS = new EnumMap<>(ElementType.class);

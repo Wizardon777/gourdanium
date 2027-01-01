@@ -30,6 +30,7 @@ public enum OreCropType {
     LIFE("life", "Life", 0x4CAF50, 6, List.of(), () -> ModBlocks.ELEMENTAL_ORES.get(ElementType.LIFE).get()),
     DEATH("death", "Death", 0x4A148C, 6, List.of(), () -> ModBlocks.ELEMENTAL_ORES.get(ElementType.DEATH).get()),
     CHAOS("chaos", "Chaos", 0xD500F9, 25, List.of(), () -> ModBlocks.ELEMENTAL_ORES.get(ElementType.CHAOS).get()),
+    COLORFUL("colorful", "Colorful", 0xFF69B4, 4, List.of(), () -> ModBlocks.COLORFUL_ORE.get()),
 
     // Mekanism & Shared Tech Metals
     OSMIUM("osmium", "Osmium", 0x7A9BB8, 5, List.of("mekanism"), () -> firstModdedBlock("alltheores:iridium_ore", "alltheores:deepslate_iridium_ore", "alltheores:sapphire_ore", "alltheores:deepslate_sapphire_ore", "alltheores:ruby_ore", "alltheores:deepslate_ruby_ore", "alltheores:cinnabar_ore", "alltheores:deepslate_cinnabar_ore", "alltheores:sulfur_ore", "alltheores:deepslate_sulfur_ore", "alltheores:aluminum_ore", "alltheores:deepslate_aluminum_ore", "alltheores:silver_ore", "alltheores:deepslate_silver_ore", "alltheores:zinc_ore", "alltheores:deepslate_zinc_ore", "alltheores:platinum_ore", "alltheores:deepslate_platinum_ore", "alltheores:nickel_ore", "alltheores:deepslate_nickel_ore", "alltheores:fluorite_ore", "alltheores:deepslate_fluorite_ore", "alltheores:uranium_ore", "alltheores:deepslate_uranium_ore", "alltheores:lead_ore", "alltheores:deepslate_lead_ore", "alltheores:tin_ore", "alltheores:deepslate_tin_ore", "alltheores:osmium_ore", "alltheores:deepslate_osmium_ore", "mekanism:osmium_ore", "mekanism:deepslate_osmium_ore")),
@@ -46,7 +47,7 @@ public enum OreCropType {
     ZINC("zinc", "Zinc", 0xB8D4C8, 4, List.of("create", "railcraft", "gtceu"), () -> firstModdedBlock("create:zinc_ore", "create:deepslate_zinc_ore", "railcraft:zinc_ore", "railcraft:deepslate_zinc_ore", "gtceu:sphalerite_ore", "gtceu:deepslate_sphalerite_ore")),
 
     // Thermal, Immersive Engineering & Occultism
-    SILVER("silver", "Silver", 0xD9E4EC, 5, List.of("thermal", "immersiveengineering", "modern_industrialization", "occultism", "railcraft", "gtceu"), () -> firstModdedBlock("thermal:silver_ore", "thermal:deepslate_silver_ore", "immersiveengineering:ore_silver", "immersiveengineering:deepslate_ore_silver", "modern_industrialization:silver_ore", "modern_industrialization:deepslate_silver_ore", "occultism:silver_ore", "occultism:silver_ore_deepslate", "railcraft:silver_ore", "railcraft:deepslate_silver_ore", "gtceu:silver_ore", "gtceu:deepslate_silver_ore")),
+    SILVER("silver", "Silver", 0xD9E4EC, 5, List.of("thermal", "immersiveengineering", "modern_industrialization", "occultism", "railcraft", "gtceu", "ltxi"), () -> firstModdedBlock("thermal:silver_ore", "thermal:deepslate_silver_ore", "immersiveengineering:ore_silver", "immersiveengineering:deepslate_ore_silver", "modern_industrialization:silver_ore", "modern_industrialization:deepslate_silver_ore", "occultism:silver_ore", "occultism:silver_ore_deepslate", "railcraft:silver_ore", "railcraft:deepslate_silver_ore", "gtceu:silver_ore", "gtceu:deepslate_silver_ore", "ltxi:silver_ore", "ltxi:deepslate_silver_ore")),
     ALUMINUM("aluminum", "Aluminum", 0xDCE3E8, 4, List.of("immersiveengineering"), () -> firstModdedBlock("immersiveengineering:ore_aluminum", "immersiveengineering:deepslate_ore_aluminum")),
     SULFUR("sulfur", "Sulfur", 0xE6D645, 4, List.of("thermal", "railcraft", "gtceu"), () -> firstModdedBlock("thermal:sulfur_ore", "thermal:deepslate_sulfur_ore", "railcraft:sulfur_ore", "railcraft:deepslate_sulfur_ore", "gtceu:sulfur_ore", "gtceu:deepslate_sulfur_ore")),
     NITER("niter", "Niter", 0xEDE6DF, 4, List.of("thermal"), () -> firstModdedBlock("thermal:niter_ore", "thermal:deepslate_niter_ore")),
@@ -65,7 +66,7 @@ public enum OreCropType {
     ANTIMONY("antimony", "Antimony", 0x9CA6B8, 5, List.of("modern_industrialization"), () -> firstModdedBlock("modern_industrialization:antimony_ore", "modern_industrialization:deepslate_antimony_ore")),
     MONAZITE("monazite", "Monazite", 0xD98A3C, 6, List.of("modern_industrialization"), () -> firstModdedBlock("modern_industrialization:monazite_ore", "modern_industrialization:deepslate_monazite_ore")),
     TUNGSTEN("tungsten", "Tungsten", 0x484F59, 8, List.of("modern_industrialization"), () -> firstModdedBlock("modern_industrialization:tungsten_ore", "modern_industrialization:deepslate_tungsten_ore")),
-    TITANIUM("titanium", "Titanium", 0xC7D1DB, 10, List.of("modern_industrialization", "stellaris"), () -> firstModdedBlock("modern_industrialization:titanium_ore", "modern_industrialization:deepslate_titanium_ore", "stellaris:titanium_ore", "stellaris:deepslate_titanium_ore", "stellaris:moon_titanium_ore")),
+    TITANIUM("titanium", "Titanium", 0xC7D1DB, 10, List.of("modern_industrialization", "stellaris", "ltxi"), () -> firstModdedBlock("modern_industrialization:titanium_ore", "modern_industrialization:deepslate_titanium_ore", "stellaris:titanium_ore", "stellaris:deepslate_titanium_ore", "stellaris:moon_titanium_ore", "ltxi:titanium_ore", "ltxi:deepslate_titanium_ore")),
     IRIDIUM("iridium", "Iridium", 0xE2EAF2, 12, List.of("modern_industrialization"), () -> firstModdedBlock("modern_industrialization:iridium_ore", "modern_industrialization:deepslate_iridium_ore")),
 
     // Powah, Occultism & Draconic Evolution
@@ -112,7 +113,18 @@ public enum OreCropType {
     BLAZING_QUARTZ("blazing_quartz", "Blazing Quartz", 0xF29438, 7, List.of("malum"), () -> firstModdedBlock("malum:blazing_quartz_ore")),
     COBALT("cobalt", "Cobalt", 0x2858D9, 8, List.of("railcraft", "gtceu"), () -> firstModdedBlock("gtceu:cobalt_ore", "gtceu:deepslate_cobalt_ore", "railcraft:cobalt_ore", "railcraft:deepslate_cobalt_ore")),
     CHROMIUM("chromium", "Chromium", 0xE6A8D7, 10, List.of("gtceu"), () -> firstModdedBlock("gtceu:chromite_ore", "gtceu:deepslate_chromite_ore")),
-    NEODYMIUM("neodymium", "Neodymium", 0x6E5D75, 10, List.of("gtceu"), () -> firstModdedBlock("gtceu:neodymium_ore", "gtceu:deepslate_neodymium_ore")),;
+    NEODYMIUM("neodymium", "Neodymium", 0x6E5D75, 10, List.of("gtceu"), () -> firstModdedBlock("gtceu:neodymium_ore", "gtceu:deepslate_neodymium_ore")),
+    // Extended Mod Compatibility (v1.0.4)
+    NIOBIUM("niobium", "Niobium", 0x6E85D8, 12, List.of("ltxi"), () -> firstModdedBlock("ltxi:niobium_ore")),
+    ARCANE_CRYSTAL("arcane_crystal", "Arcane Crystal", 0x52D9F5, 7, List.of("forbidden_arcanus"), () -> firstModdedBlock("forbidden_arcanus:arcane_crystal_ore", "forbidden_arcanus:deepslate_arcane_crystal_ore")),
+    RUNIC_STONE("runic_stone", "Runic Stone", 0x45C8D9, 8, List.of("forbidden_arcanus"), () -> firstModdedBlock("forbidden_arcanus:runic_stone", "forbidden_arcanus:dark_runic_stone")),
+    STELLA_ARCANUM("stella_arcanum", "Stella Arcanum", 0xE8D858, 15, List.of("forbidden_arcanus"), () -> firstModdedBlock("forbidden_arcanus:stella_arcanum")),
+    RESONARIUM("resonarium", "Resonarium", 0x2898A8, 9, List.of("deeperdarker"), () -> firstModdedBlock("deeperdarker:resonarium_ore", "deeperdarker:sculk_stone_resonarium_ore", "deeperdarker:gloomslate_resonarium_ore")),
+    AMBROSIUM("ambrosium", "Ambrosium", 0xF5D845, 4, List.of("aether"), () -> firstModdedBlock("aether:ambrosium_ore")),
+    ZANITE("zanite", "Zanite", 0x8A45D9, 7, List.of("aether"), () -> firstModdedBlock("aether:zanite_ore")),
+    GRAVITITE("gravitite", "Gravitite", 0xE868C8, 12, List.of("aether"), () -> firstModdedBlock("aether:gravitite_ore")),
+    PULSATING_CRYSTAL("pulsating_crystal", "Pulsating Crystal", 0x38D978, 8, List.of("enderio"), () -> firstModdedBlock("enderio:pulsating_alloy_block")),
+    VIBRANT_CRYSTAL("vibrant_crystal", "Vibrant Crystal", 0x9EE838, 11, List.of("enderio"), () -> firstModdedBlock("enderio:vibrant_alloy_block")),;
 
     private final String id;
     private final String displayName;
@@ -138,11 +150,11 @@ public enum OreCropType {
         return Blocks.AIR;
     }
 
-    public String getId() { return id; }
-    public String getDisplayName() { return displayName; }
-    public int getColor() { return color; }
-    public int getXpLevels() { return xpLevels; }
-    public List<String> getRequiredMods() { return requiredMods; }
+    public String getId() { return id ; }
+    public String getDisplayName() { return displayName ; }
+    public int getColor() { return color ; }
+    public int getXpLevels() { return xpLevels ; }
+    public List<String> getRequiredMods() { return requiredMods ; }
 
     public boolean isEnabled() {
 if (requiredMods.isEmpty()) return true;
@@ -151,6 +163,6 @@ if (!anyLoaded) return false;
 Block b = getOreBlock();
 return b != null && b != Blocks.AIR;
 }
-public boolean requiresGrowthCatalyst() { return this == CHAOS || this == DRACONIUM || this == ALLTHEMODIUM || this == VIBRANIUM || this == UNOBTAINIUM || this == ENDERIUM || this == VULPUS || this == IMMERSIVE_VIBRANIUM || this == CALORITE || this == ANGLESITE || this == BENITOITE || this == UTHERIUM || this == DIOPSIDE || this == FIERY || this == REPLICA || this == CHROMIUM || this == NEODYMIUM; }
-    public Block getOreBlock() { return oreSupplier.get(); }
+public boolean requiresGrowthCatalyst() { return this == CHAOS || this == DRACONIUM || this == ALLTHEMODIUM || this == VIBRANIUM || this == UNOBTAINIUM || this == ENDERIUM || this == VULPUS || this == IMMERSIVE_VIBRANIUM || this == CALORITE || this == ANGLESITE || this == BENITOITE || this == UTHERIUM || this == DIOPSIDE || this == FIERY || this == REPLICA || this == CHROMIUM || this == NEODYMIUM || this == NIOBIUM || this == STELLA_ARCANUM || this == GRAVITITE || this == VIBRANT_CRYSTAL; }
+    public Block getOreBlock() { return oreSupplier.get() ; }
 }

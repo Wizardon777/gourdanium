@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ltxi"
+    }
+  ],
+  "type": "immersiveengineering:cloche",
+  "input": "gourdanium:niobium_pumpkin_seeds",
+  "render": {
+    "type": "immersiveengineering:crop",
+    "block": "gourdanium:niobium_pumpkin_stem"
+  },
+  "results": [
+    {
+      "id": "ltxi:niobium_ore",
+      "count": 1
+    }
+  ],
+  "soil": [
+    "gourdanium:growth_catalyst"
+  ],
+  "time": 1800
+}

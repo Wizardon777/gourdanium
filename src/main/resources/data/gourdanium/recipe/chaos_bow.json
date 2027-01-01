@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " CS",
+    "HBS",
+    " CS"
+  ],
+  "key": {
+    "H": "gourdanium:gourdian_heart",
+    "B": "minecraft:bow",
+    "C": "gourdanium:chaos_element",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "gourdanium:chaos_bow",
+    "count": 1
+  }
+}

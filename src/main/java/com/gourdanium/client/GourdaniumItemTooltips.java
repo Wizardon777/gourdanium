@@ -36,6 +36,17 @@ public class GourdaniumItemTooltips {
         boolean shift = event.getFlags().hasShiftDown();
 
         // 1. Machines
+        if (stack.is(ModItems.CHAOS_BOW.get())) {
+            tip.add(Component.literal("3x draw speed & 3x power with auto-fire and built-in Chaos Infinity").withStyle(ChatFormatting.LIGHT_PURPLE));
+            tip.add(Component.literal("• Hold Right-Click to rapidly auto-fire infused Chaos Arrows").withStyle(ChatFormatting.GRAY));
+            return;
+        }
+        if (stack.is(ModItems.GOURDIAN_STAFF.get())) {
+            tip.add(Component.literal("Channels The Gourdian's fiery wrath").withStyle(ChatFormatting.DARK_PURPLE));
+            tip.add(Component.literal("• Right-Click: Launch an explosive Fireball").withStyle(ChatFormatting.GRAY));
+            tip.add(Component.literal("• Sneak + Right-Click: Call down a Lightning & Flame meteor strike at your cursor").withStyle(ChatFormatting.GRAY));
+            return;
+        }
         if (stack.is(ModItems.PUMPKIN_BIO_GENERATOR_ITEM.get())) {
             tip.add(Component.literal("Generates Forge Energy (FE) from organic & gourd fuels").withStyle(ChatFormatting.GRAY));
             if (shift) {

@@ -54,6 +54,21 @@
           "name": "gourdanium:gourdian_trophy"
         }
       ]
+    },
+    {
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "gourdanium:gourdian_staff",
+          "conditions": [
+            {
+              "condition": "minecraft:random_chance",
+              "chance": 0.35
+            }
+          ]
+        }
+      ]
     }
   ]
 }

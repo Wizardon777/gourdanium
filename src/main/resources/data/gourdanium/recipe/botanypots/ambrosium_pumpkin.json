@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:ambrosium_pumpkin_seeds"
+  },
+  "categories": [
+    "dirt",
+    "farmland"
+  ],
+  "growthTicks": 2400,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:ambrosium_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "aether:ambrosium_ore"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "aether:ambrosium_ore",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:ambrosium_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}

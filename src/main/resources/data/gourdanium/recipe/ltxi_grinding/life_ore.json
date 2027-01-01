@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ltxi"
+    }
+  ],
+  "type": "ltxi:grinding",
+  "item_inputs": [
+    {
+      "ingredient": "gourdanium:life_ore"
+    }
+  ],
+  "item_results": [
+    {
+      "count": {
+        "min": 2,
+        "max": 3
+      },
+      "id": "gourdanium:life_element"
+    }
+  ]
+}

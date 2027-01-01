@@ -28,6 +28,16 @@
       "type": "patchouli:text",
       "title": "Extended Modded Crops",
       "text": "Additional crops activate automatically when these mods are installed:$(br2)$(li)$(#1A5FB4)Magic & Dimensions$(): Twilight Forest (Ironwood, Knightmetal, Fiery), The Undergarden (Cloggrum, Froststeel, Utherium, Regalium), Blue Skies (Falsite, Ventium, Horizonite, Charoite, Diopside, Aquite), Ars Nouveau (Source Gem), Malum (Soulstone, Blazing Quartz)$(li)$(#1A5FB4)Tech & Gear$(): Silent Gear (Crimson Iron, Azure Silver, Bort), Extreme Reactors (Yellorite, Anglesite, Benitoite), PneumaticCraft (Compressed Iron), Replication (Replica), Forestry, Railcraft, and GregTech (Cobalt, Chromium, Neodymium)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "LTX Industries",
+      "text": "Supports $(#1A5FB4)Silver$(), $(#1A5FB4)Titanium$(), and endgame $(#5E2A84)Niobium$() ore crops.$(br2)$(#5E2A84)Niobium Pumpkin Seeds$() require a $(#E5A50A)Growth Catalyst$() beneath the farmland (or inside Botany Pots & Garden Cloches)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Magic & Dimension Mods",
+      "text": "$(li)$(#1A5FB4)Forbidden & Arcanus$(): Arcane Crystal, Runic Stone & Stella Arcanum (Catalyst).$(li)$(#1A5FB4)Deeper and Darker$(): Resonarium.$(li)$(#1A5FB4)The Aether$(): Ambrosium, Zanite & Gravitite (Catalyst).$(li)$(#1A5FB4)Ender IO$(): Pulsating Crystal & Vibrant Crystal (Catalyst)."
     }
   ]
 }

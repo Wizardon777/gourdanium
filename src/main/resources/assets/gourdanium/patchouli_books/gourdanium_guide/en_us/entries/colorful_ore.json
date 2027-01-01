@@ -1,0 +1,24 @@
+{
+  "name": "Colorful Ore & Dyes",
+  "icon": "gourdanium:colorful_element",
+  "category": "gourdanium:crops",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Prismatic Agriculture",
+      "text": "$(#1A5FB4)Colorful Ore$() is a rainbow-infused mineral pumpkin grown from $(#1A5FB4)Colorful Pumpkin Seeds$().$(br2)To splice $(#1A5FB4)Colorful Pumpkin Seeds$() in the $(#5E2A84)Pumpkin DNA Smasher$(), infuse $(#5E2A84)Pumpkin Seeds$() with $(#5E2A84)64x of any Dye$() alongside Water, XP, and FE."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Universal Dye Crafting",
+      "text": "Mine $(#1A5FB4)Colorful Ore$() (or process it in Create, Mekanism, Oritech, Immersive Engineering, or LTX Grinders) to obtain $(#1A5FB4)Colorful Elements$().$(br2)Arrange $(#5E2A84)1 to 3 Colorful Elements$() in unique patterns on a Crafting Table—with no other ingredients required—to craft $(#5E2A84)8x of any of the 16 vanilla dyes$()!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "gourdanium:colorful_to_red_dye",
+      "recipe2": "gourdanium:colorful_to_blue_dye",
+      "text": "Every dye color has its own distinct Colorful Element grid shape."
+    }
+  ]
+}

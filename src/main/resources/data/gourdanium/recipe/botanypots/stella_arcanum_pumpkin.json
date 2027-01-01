@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "botanypots"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    }
+  ],
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "gourdanium:stella_arcanum_pumpkin_seeds"
+  },
+  "categories": [
+    "growth_catalyst"
+  ],
+  "growthTicks": 4500,
+  "display": [
+    {
+      "type": "botanypots:aging",
+      "block": "gourdanium:stella_arcanum_pumpkin_stem"
+    },
+    {
+      "type": "botanypots:simple",
+      "block": "forbidden_arcanus:stella_arcanum"
+    }
+  ],
+  "drops": [
+    {
+      "chance": 1.0,
+      "output": {
+        "id": "forbidden_arcanus:stella_arcanum",
+        "count": 1
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "gourdanium:stella_arcanum_pumpkin_seeds",
+        "count": 1
+      }
+    }
+  ]
+}
